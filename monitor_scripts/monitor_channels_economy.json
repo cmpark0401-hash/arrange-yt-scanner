@@ -1,3085 +1,3130 @@
 [
-  {
-    "name": "주식원샷",
-    "type": "일반, 뉴스",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCIh431O7x00rZke3oNBuRRA/videos"
-  },
-  {
-    "name": "경제 원탑",
-    "type": "일반, 뉴스",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCDjaj6eENGMvgIXfeRErPmA/videos"
-  },
-  {
-    "name": "세계경제 돋보기",
-    "type": "일반, 뉴스",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCMyh92T40NDc9KU48fwvZ1g/videos"
-  },
-  {
-    "name": "머니인사이드",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "지식"
-    ],
-    "url": "https://www.youtube.com/@moneyinside7/videos"
-  },
-  {
-    "name": "손에잡히는경제",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCiYbaVEODktcsh09454Grow/videos"
-  },
-  {
-    "name": "머니코믹스",
-    "type": "대형",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCJo6G1u0e_-wS-JQn3T-zEw/videos"
-  },
-  {
-    "name": "만약에 머니",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCSqFJxc0zYKLTr2IwFth2pA/videos"
-  },
-  {
-    "name": "얄궂은 경제학",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC2JEVexKegalan4xSKjVQ0g/videos"
-  },
-  {
-    "name": "경제대부",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCGCErZ-T_s7EBNwCaVPL3MA/videos"
-  },
-  {
-    "name": "경제월드",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC69XUaMNFTEQrzEX9o9mzlg/videos"
-  },
-  {
-    "name": "경제왕토끼",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCAjzp7zDnyxMqR3kOfFd78g/videos"
-  },
-  {
-    "name": "손안의 경제학",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCgwHXvgQz4CJ9fs_qMJY61Q/videos"
-  },
-  {
-    "name": "머니 크래시",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCKRghMaUe3TgBhC3HTGpkng/videos"
-  },
-  {
-    "name": "경제균열",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCvY9E3Qsl8po5KHFx6_RSYw/videos"
-  },
-  {
-    "name": "경제읽음이",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCVc2lEXhZ9-xogfmjQZ9P2w/videos"
-  },
-  {
-    "name": "미니경제학",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCGJpC3KxPtAmEpUR1m3SitQ/videos"
-  },
-  {
-    "name": "모두의 경제학",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCr3YuOKqZeeMWStpeIOsu6g/videos"
-  },
-  {
-    "name": "방구석 경제학",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC7MYJo2LuhYBodjt3BTLyQw/videos"
-  },
-  {
-    "name": "만화 경제학",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCOrRuK7IJq1a7scuEPYIm3w/videos"
-  },
-  {
-    "name": "농부의 경제학",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCsYEheohThz9KQz8K4S2KXA/videos"
-  },
-  {
-    "name": "탐정 경제학",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCdaNdGLg6zwyBThOdyJY4rw/videos"
-  },
-  {
-    "name": "집구석경제학",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCdA_ovMcYiNgbkf4624Tbxw/videos"
-  },
-  {
-    "name": "새싹경제학",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/@%EC%83%88%EC%8B%B9%EA%B2%BD%EC%A0%9C%ED%95%99/videos"
-  },
-  {
-    "name": "럭키경제학",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCVyp8N1xXhPY3yNNjXuiMmw/videos"
-  },
-  {
-    "name": "클릭 경제학",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/@%ED%81%B4%EB%A6%AD%EA%B2%BD%EC%A0%9C%ED%95%99/videos"
-  },
-  {
-    "name": "솔직한 경제학",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/@%EC%86%94%EC%A7%81%ED%95%9C%EA%B2%BD%EC%A0%9C%ED%95%99/videos"
-  },
-  {
-    "name": "원가 공개 경제학",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/@%EC%9B%90%EA%B0%80%EA%B3%B5%EA%B0%9C%EA%B2%BD%EC%A0%9C%ED%95%99/videos"
-  },
-  {
-    "name": "준의경제학",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/@jun_Economic_Note/videos"
-  },
-  {
-    "name": "궁금한경제학",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/@%EA%B6%81%EA%B8%88%ED%95%9C%EA%B2%BD%EC%A0%9C%ED%95%99TV/videos"
-  },
-  {
-    "name": "퐁퐁퐁경제학",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/@%ED%90%81%ED%90%81%ED%90%81%EA%B2%BD%EC%A0%9C%ED%95%99/videos"
-  },
-  {
-    "name": "코믹스 경제",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/@%EC%BD%94%EB%AF%B9%EC%8A%A4%EA%B2%BD%EC%A0%9C/videos"
-  },
-  {
-    "name": "쉽게이해되는 경제",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/@%EA%B2%8C%EC%9D%B4%ED%95%B4%ED%95%98%EB%8A%94%EA%B2%BD%EC%A0%9C/videos"
-  },
-  {
-    "name": "까칠한 밍광의 경제학",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/@%EA%B9%8C%EC%B9%A0%ED%95%9C%EB%B0%8D%EA%B4%91%EC%9D%98%EA%B2%BD%EC%A0%9C%ED%95%99/videos"
-  },
-  {
-    "name": "경제따라잡기",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/@%EC%A0%9C%EB%94%B0%EB%9D%BC%EC%9E%A1%EA%B8%B0/videos"
-  },
-  {
-    "name": "삼프로TV 3PROTV",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA/videos"
-  },
-  {
-    "name": "주식곳간TV",
-    "type": "AI",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC-EXaKpLk1Q_rsFDuvBUijA/videos"
-  },
-  {
-    "name": "안녕 경제학",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCgenwTJG6JVrfwMU5XWlaCA/videos"
-  },
-  {
-    "name": "경제우체부",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCr9ypiZp4EbjJuw2ZYB1vpQ/videos"
-  },
-  {
-    "name": "또박경제",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCdO4PK4YGt3kWavoPqwZt8Q/videos"
-  },
-  {
-    "name": "너굴경제",
-    "type": "대형",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCXD1p0ghcxXj8u4s5jYbGkw/videos"
-  },
-  {
-    "name": "골고루 경제학",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCR2242gJ23KCtXU3yEZeh2A/videos"
-  },
-  {
-    "name": "튼튼한경제",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCRBI18JmuwLD-zAnulDAPlw/videos"
-  },
-  {
-    "name": "경제엔진",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCiWWYhMh9fdWtluuenw8FdA/videos"
-  },
-  {
-    "name": "혼돈의경제학",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCpj0CzATn2UROFHBOZWs7hw/videos"
-  },
-  {
-    "name": "Behind the Economy",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCNEd5MSfrb3ZDLyg_djHasA/videos"
-  },
-  {
-    "name": "이지한 경제학",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCJlAQms1kpG_dzEoLnybQuw/videos"
-  },
-  {
-    "name": "경제해적단",
-    "type": "대형",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCn49LSg2JSP-9rXV5G2kt4A/videos"
-  },
-  {
-    "name": "웨이크업(Rethink Everything)",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCDDK_fAXMb9ilLib_sx5pCQ/videos"
-  },
-  {
-    "name": "귀로 읽는 시사&정치",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCo50Iv5SJFJEGJfZTJcCSHA/videos"
-  },
-  {
-    "name": "경제사회자",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCu69_0_kueMuY0CB6K63qlA/videos"
-  },
-  {
-    "name": "경제뒷풀이",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCXxLftv9YnegsNeV6D8DD4Q/videos"
-  },
-  {
-    "name": "경제주주",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCbeRO6fwhmqtnT8aqepI4jg/videos"
-  },
-  {
-    "name": "각자돈생",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCQyD_YNIAEN0aw9Ik8lih5A/videos"
-  },
-  {
-    "name": "부자의경제학",
-    "type": "대형",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UC1nmYBR3WmSeD0wyCLI_-Uw/videos"
-  },
-  {
-    "name": "경제만물상",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCCze68XRwXdHdSGQxQ1TL1g/videos"
-  },
-  {
-    "name": "미치는 경제학",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCZx7maKOiYcJ9VwWugLFgDw/videos"
-  },
-  {
-    "name": "부자의 투자공부",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCk3O9K0-2VDjMB0QgHgPcvQ/videos"
-  },
-  {
-    "name": "이코노노트",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCjVfe0iq7wnjo3FnVMjHxEw/videos"
-  },
-  {
-    "name": "세상 물정 경제학",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCEU5I1wsNLLcnahY9twB7jA/videos"
-  },
-  {
-    "name": "경제국밥",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UC73EoITC1GKEV_TB4umo2Xw/videos"
-  },
-  {
-    "name": "부자부모의 경제학",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCFTL909A_dW2r49DEPQCP1Q/videos"
-  },
-  {
-    "name": "경제가머니",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UC5XmsO5bAzYJldVbLdQXWYw/videos"
-  },
-  {
-    "name": "부엉이경제",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UC1lrcZf0g45fFnZxz0hPEZQ/videos"
-  },
-  {
-    "name": "하루 경제학",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCdKHZ80r_XwCsTaSdau7vpw/videos"
-  },
-  {
-    "name": "돈공부연구소",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCI58ocQJ-q_GRd9PvwOVozQ/videos"
-  },
-  {
-    "name": "실패박물관",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCLbzSbiWVtEJ85vHFmAc9Kw/videos"
-  },
-  {
-    "name": "잼있는경제",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCQre3jMZPr0veJSXandXv_Q/videos"
-  },
-  {
-    "name": "재밌는경제TV",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCFmqs529bROpBxJ_pplqolQ/videos"
-  },
-  {
-    "name": "경제상승선",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCgRdffJ7Dn_FKfJA7s8FURQ/videos"
-  },
-  {
-    "name": "사이다 경제학",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCD-EFfnqAtdGYTfmgFHj4Kw/videos"
-  },
-  {
-    "name": "경제 완전 정복",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCRsrXJ2rHjy8_z9YxZeewxw/videos"
-  },
-  {
-    "name": "주린이경제학",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCMKNGcOiDjQkroDtuCdocuQ/videos"
-  },
-  {
-    "name": "경제비책",
-    "type": "일반",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UClSOzp3K_iryaoC3CwJHrog/videos"
-  },
-  {
-    "name": "경제만 골라덕",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC0FRwf7ZjYrrKRvbaIpch2A/videos"
-  },
-  {
-    "name": "똑소리나는 경제",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCDyYa5W3irNM3dDpajC9EWw/videos"
-  },
-  {
-    "name": "경제의세계",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCJjwQKA8aMVPPh9BFb7JCbg/videos"
-  },
-  {
-    "name": "돈공부",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCqhjUTPMWpZWc7tj-KtzVyA/videos"
-  },
-  {
-    "name": "경제라는 게임",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCX-lp0E_DZgZpihv4qFrYwQ/videos"
-  },
-  {
-    "name": "경제화이팅",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCInJSOkTvEwmjzuOM0uAepQ/videos"
-  },
-  {
-    "name": "항아리 경제학",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCHRLqYp7U9uZGtgSrcp8VTA/videos"
-  },
-  {
-    "name": "경제탐험가",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC5hwbRRuNY7wP2oFwkbeSng/videos"
-  },
-  {
-    "name": "돈냄새 경제학",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCIMbYMOydA2UvDqIm9PIn4Q/videos"
-  },
-  {
-    "name": "이코노메이션",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCR629PKWsIKlq75B3n1uQ2Q/videos"
-  },
-  {
-    "name": "경제초고수",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCXwOVioPSL6T3mBvcGFuOYg/videos"
-  },
-  {
-    "name": "K-흥망노트",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCG5JAZyD62ud8g88LeK2mLw/videos"
-  },
-  {
-    "name": "지식발굴단",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCrVqJnckVKzUAvzmk1rgElQ/videos"
-  },
-  {
-    "name": "픽코리아",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC3VtLXnkUGzKMG_Y51QpwIA/videos"
-  },
-  {
-    "name": "이철진TV",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCZu4A9sck1jIIVwZcsqfGpg/videos"
-  },
-  {
-    "name": "참쉬운경제",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCwdJU77Yi98CXAGG7kzhJ2w/videos"
-  },
-  {
-    "name": "기업탐정 워니",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCumlXYF9PSAOLVab2Wf6_lA/videos"
-  },
-  {
-    "name": "이지경제학",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCT79lEUKFOq-KTr95dPCBnA/videos"
-  },
-  {
-    "name": "경제팩트",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC2YEzIl9lftcJYWBW_5ZUdQ/videos"
-  },
-  {
-    "name": "경제와지구",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCbzegIz18zlVvOkM-pEdGOA/videos"
-  },
-  {
-    "name": "세계경제이야기",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCfOhunfxnhP8H5bkNIXcg8g/videos"
-  },
-  {
-    "name": "똑똑한 경제학",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCRwGtAIx3HXTx6HjDho0cCw/videos"
-  },
-  {
-    "name": "한국 경제 24시간",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCgPV1qLhfgJ8qMkMikHwKww/videos"
-  },
-  {
-    "name": "경제단속반",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCvvZ4AODLkBt4N8N5WLXMZw/videos"
-  },
-  {
-    "name": "나는 말하고 싶다",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCb1xhBLOG6IJEf3Sb9d_hQQ/videos"
-  },
-  {
-    "name": "지정학머니",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCZsOZ5TlKea8FwHdgAzQc_g/videos"
-  },
-  {
-    "name": "한국 경제 전망",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC7hVcX6UUJkxoVLaPuiuHSw/videos"
-  },
-  {
-    "name": "UCnralZf6HjhNQuFxJyIYwLA",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCnralZf6HjhNQuFxJyIYwLA/videos"
-  },
-  {
-    "name": "UCK91jgaEiIGfeX20wxshRPQ",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCK91jgaEiIGfeX20wxshRPQ/videos"
-  },
-  {
-    "name": "똑똑하게 돈 벌기",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCEDbet_4cQqo5_8Yw2ermKg/videos"
-  },
-  {
-    "name": "비화폐 경제연구소",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCvJUidVkYmIN09zyqr59_kQ/videos"
-  },
-  {
-    "name": "정세레이더",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCxPli71Wp_vhK4WNxVUD6Gw/videos"
-  },
-  {
-    "name": "자본극장",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCEIh3u8VQOx7MInHjvz__lQ/videos"
-  },
-  {
-    "name": "경제학 최대표",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC-3Dz_X4Z7-KahK2W7_kXsQ/videos"
-  },
-  {
-    "name": "돈이 보이는 경제수업",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCfAQXV6xjUhynE3qY-IEAAA/videos"
-  },
-  {
-    "name": "콧수염 경제학",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCDMSW-sCNhLadzaGoRPjRRg/videos"
-  },
-  {
-    "name": "깊은 경제",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCu4AJeb4Uv9OkqiabTJ13DQ/videos"
-  },
-  {
-    "name": "충격경제학",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCskVUSpwzoNLjDQthwLye9g/videos"
-  },
-  {
-    "name": "안전경제학",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCG7uyFm6QOKV5yfsXVUX-TA/videos"
-  },
-  {
-    "name": "보통의 경제학 - 쉬운 경제 지식",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCXa2557vQIHgOSpuxuhfE4w/videos"
-  },
-  {
-    "name": "돈의시선",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCY1vwGjZMzmdduB6LS6cuYg/videos"
-  },
-  {
-    "name": "경제이야기",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCse2qRMJ1P4EeJ3boSCZR7g/videos"
-  },
-  {
-    "name": "미니소식단",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCz-m6nRrX7oUhg6e0_nwWtw/videos"
-  },
-  {
-    "name": "경제 속사정",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC4BrdNAkFZWv6um59O63I9Q/videos"
-  },
-  {
-    "name": "퇴근후 경제학",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCt5-zOmdbbPve-KEQS4r-hg/videos"
-  },
-  {
-    "name": "경제한눈에",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC9FOg9rx8QRoqE2Nrh-02vQ/videos"
-  },
-  {
-    "name": "경제명탐정",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCTFgiQHMEWyrbnWQcfEN1Xg/videos"
-  },
-  {
-    "name": "코믹스 경제",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCY4FGn0d7ltiW6GDypGnaMA/videos"
-  },
-  {
-    "name": "원가 공개 경제학",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC092e5GLtfXQMFRCoJYB0lw/videos"
-  },
-  {
-    "name": "까칠한 밍광의 경제학",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCQUYP4l2g49AZLqa-sIm-uw/videos"
-  },
-  {
-    "name": "퐁퐁퐁경제학",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCdskFv3XMO41NG-UMuAfMyg/videos"
-  },
-  {
-    "name": "머니인사이드",
-    "type": "대형",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCxfko2YOD6DODYRGzeOPhIQ/videos"
-  },
-  {
-    "name": "지식인사이드",
-    "type": "대형",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCA_hgsFzmynpv1zkvA5A7jA/videos"
-  },
-  {
-    "name": "신사임당",
-    "type": "대형",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCaJdckl6MBdDPDf75Ec_bJA/videos",
-    "force_tier": "S"
-  },
-  {
-    "name": "크랩 KLAB",
-    "type": "대형",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCoxT1kQSLq564FwpK473w-g/videos",
-    "force_tier": "S"
-  },
-  {
-    "name": "언더스탠딩 : 세상의 모든 지식",
-    "type": "대형",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCIUni4ScRp4mqPXsxy62L5w/videos",
-    "force_tier": "S"
-  },
-  {
-    "name": "EO Korea",
-    "type": "대형",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCQ2DWm5Md16Dc3xRwwhVE7Q/videos",
-    "force_tier": "S"
-  },
-  {
-    "name": "경제사냥꾼",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC7usMJDHmtbs_oegmzQKKMA/videos"
-  },
-  {
-    "name": "경제스나이퍼",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCKdh8NJ8f1_5Xc4ru8kGl5Q/videos"
-  },
-  {
-    "name": "경제의 흐름",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCdk-xhKGSTI7LZ0iYL81wkA/videos"
-  },
-  {
-    "name": "슈카월드",
-    "type": "대형",
-    "categories": [
-      "시사",
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg/videos"
-  },
-  {
-    "name": "경제의 신호",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCBd1M2_5voU-QGYa2MMvYOA/videos"
-  },
-  {
-    "name": "경제학 똑똑",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC2aLhOkPPZEfxTGV7OqffbQ/videos"
-  },
-  {
-    "name": "경제의 시작",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCzjmNt4AViR0rQpP6n99ZxA/videos"
-  },
-  {
-    "name": "단하나 경제학",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCAcX-VjmWB1dYPlAP7j_Htw/videos"
-  },
-  {
-    "name": "경제치트키",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCOqFcncIHYCt1Is7GzeT7oA/videos"
-  },
-  {
-    "name": "지식왕천재",
-    "type": "AI",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCn222kwFLDyPzh1ARzLe-tA/videos"
-  },
-  {
-    "name": "돈의열전",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC3OMoXs8Vaxdu3RTAGqwLfA/videos"
-  },
-  {
-    "name": "골드바 경제학",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC93h1a_Cs9Zncv2V3oHwCTw/videos"
-  },
-  {
-    "name": "스피드경제",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCxiM76orVSHlskkLeN_NxpQ/videos"
-  },
-  {
-    "name": "지금경제",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCMAtLzceOE4weyN-Lf4zXAw/videos"
-  },
-  {
-    "name": "경제중심지",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC2OKEf-u1WePToSaz9nLuOg/videos"
-  },
-  {
-    "name": "인생천재",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCxlUD-zzjz8vURg-olPl4MQ/videos"
-  },
-  {
-    "name": "오지랖경제",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC9FfMrpz8TJMTi84Dlc-ySg/videos"
-  },
-  {
-    "name": "바이스톰 코리아",
-    "type": "일반",
-    "categories": [
-      "시사",
-      "국뽕",
-      "해외반응"
-    ],
-    "url": "https://www.youtube.com/channel/UC_YMjWL8rj2TRkunDRrlUPA/videos"
-  },
-  {
-    "name": "쓸모왕",
-    "type": "일반",
-    "categories": [
-      "시사",
-      "국뽕",
-      "해외반응"
-    ],
-    "url": "https://www.youtube.com/channel/UCVObSp4MlJwCsh6vtKz4PHQ/videos"
-  },
-  {
-    "name": "홍시채널",
-    "type": "일반",
-    "categories": [
-      "시사",
-      "국뽕",
-      "해외반응"
-    ],
-    "url": "https://www.youtube.com/channel/UCGv2BVEQQwcezvFXbEX8xnQ/videos"
-  },
-  {
-    "name": "꿀튜브",
-    "type": "일반",
-    "categories": [
-      "시사",
-      "국뽕",
-      "해외반응"
-    ],
-    "url": "https://www.youtube.com/channel/UCWBhajLdX4Go7KHzDWyBHXw/videos"
-  },
-  {
-    "name": "이상하TV",
-    "type": "일반, 뉴스",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCsOFUBNmRjtvK2TQcITBVEA/videos"
-  },
-  {
-    "name": "영양만점경제",
-    "type": "일반, 뉴스",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCKZaPo7JnipwYuVgwpu07HA/videos"
-  },
-  {
-    "name": "경제담론",
-    "type": "일반, 뉴스",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCOiRCmnv_nX2ypat6DNRhmQ/videos"
-  },
-  {
-    "name": "세상해설소",
-    "type": "일반, 뉴스",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCskY2hb_QQrqLhCipN4MDVQ/videos"
-  },
-  {
-    "name": "역사여행",
-    "type": "일반, 뉴스",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCCEvBFx52AFs4iff-9FMBFQ/videos"
-  },
-  {
-    "name": "백만사전",
-    "type": "일반, 뉴스",
-    "categories": [
-      "경제",
-      "시사"
-    ],
-    "url": "https://www.youtube.com/channel/UCctpAWSAuzdHPi7HnUoDgFg/videos"
-  },
-  {
-    "name": "한반도 백과사전",
-    "type": "일반, 뉴스",
-    "categories": [
-      "시사",
-      "국뽕"
-    ],
-    "url": "https://www.youtube.com/channel/UCFZHPrufdDE7AKeF7wule9A/videos"
-  },
-  {
-    "name": "일등경제",
-    "type": "일반, 뉴스",
-    "categories": [
-      "시사",
-      "국뽕"
-    ],
-    "url": "https://www.youtube.com/channel/UCLjD99jX6LOYWeFZLQQNHTg/videos"
-  },
-  {
-    "name": "경제백서",
-    "type": "일반, 뉴스",
-    "categories": [
-      "경제",
-      "국뽕"
-    ],
-    "url": "https://www.youtube.com/channel/UC8CWQas_ZPTFFoCrV0ONj0g/videos"
-  },
-  {
-    "name": "찐경제",
-    "type": "일반, 뉴스",
-    "categories": [
-      "경제",
-      "국뽕"
-    ],
-    "url": "https://www.youtube.com/channel/UC-PQPucINFHZAla_ri355RA/videos"
-  },
-  {
-    "name": "멋진 경제학",
-    "type": "일반, 뉴스",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCpRe9cd_kjrbpaxWrZ1SX7g/videos"
-  },
-  {
-    "name": "안경 경제학",
-    "type": "일반, 뉴스",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCJG9mwOwrHpNZRalbZjkk_g/videos"
-  },
-  {
-    "name": "경제바른길",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCQ1-kJ6mE4kxxTpOq-vZlIg/videos"
-  },
-  {
-    "name": "지식코드",
-    "type": "일반",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCD-hui0lRQfBGOHGSkUsHsA/videos"
-  },
-  {
-    "name": "무궁화경제",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCvm6lnP_tukv6GiBBXk-uQQ/videos"
-  },
-  {
-    "name": "마농의 시선",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCtJB07V9jTQqej10XlL89Ww/videos"
-  },
-  {
-    "name": "인류의서재",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCH_meKfR5VBaLT4Dwo-cfIg/videos"
-  },
-  {
-    "name": "경제톡톡",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC1cGmVfo9Rr8g7JrXGUVQpg/videos"
-  },
-  {
-    "name": "5천만 경제",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCkmaGEzCpB4Po3Ptl1UQ5cg/videos"
-  },
-  {
-    "name": "경제야 고맙다",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCMUaLd3PpogS-v_NvroZV9A/videos"
-  },
-  {
-    "name": "탁경제",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCBy9BR_K3C6ER3EzmooK0Zg/videos"
-  },
-  {
-    "name": "몰랐던 경제",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UClrL_jEeAYjl4hTCvN_RhJg/videos"
-  },
-  {
-    "name": "경제석사",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC3N_Kz5AYR7dkrPZHz0q83w/videos"
-  },
-  {
-    "name": "이대표 경제학",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCGzCvCq2JuFlaC-OBMlZwug/videos"
-  },
-  {
-    "name": "경제스토커",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC3lwzeugGVonQmPTyZJBhqA/videos"
-  },
-  {
-    "name": "알쓸경제픽TV",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC1VcyAkdaqacTzWa4QPxSuw/videos"
-  },
-  {
-    "name": "경제의 진짜 이유",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCj8LrGNo1sUw-h_YqEpbs1g/videos"
-  },
-  {
-    "name": "왜 망했을까",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCrtCuryqJqhD8TU9VvKjCRA/videos"
-  },
-  {
-    "name": "신비한 건축사전",
-    "type": "참고, AI고퀄",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCeEM8XgdgUyaWE1Z6_5sHbQ/videos"
-  },
-  {
-    "name": "머니스웨거",
-    "type": "참고, AI고퀄",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCHHaqYhO5hbqx4x3f96xJaQ/videos"
-  },
-  {
-    "name": "오십의 경제지도",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCqcbPnnY1jxklrdTwLH0qqA/videos"
-  },
-  {
-    "name": "경제상담소",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCmTSPV37cO8PKo1Vg8KGIuw/videos"
-  },
-  {
-    "name": "국뽕치사량",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCSzKb6c5Hhf5Z2MYimNgqlw/videos"
-  },
-  {
-    "name": "아무튼",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC1qkrJesgkKD0zl659fsUqA/videos"
-  },
-  {
-    "name": "떠먹여주는교양",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCAq8mAAFLIKXEK3nZ4I7L4w/videos"
-  },
-  {
-    "name": "아니모 인생기록관",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCQi6ZveFxKftWxiADk_o0BQ/videos"
-  },
-  {
-    "name": "무릎탁경제학",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCv8c3kIoZ6Z8HN_GfopbeCQ/videos"
-  },
-  {
-    "name": "알기쉬운 경제스쿨",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCecKUJ_BDvc2iEtB-n3VZ8g/videos"
-  },
-  {
-    "name": "해외감동오픈",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCJymjv6IDHQGiOQB_wrHwjA/videos"
-  },
-  {
-    "name": "한국경제의저력",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC3ym_5MrKoH3WPJHmn7uhng/videos"
-  },
-  {
-    "name": "머니인더트랩",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCtjj8T7n2_jS92pfMeWdoWQ/videos"
-  },
-  {
-    "name": "경제꽈배기",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCfUf6Mf8mWh5CnyI1zkbEHg/videos"
-  },
-  {
-    "name": "누룽지 - 정보를 구수하고 빠삭하게 알려드림",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCAGsOPVivN4YgJRf6Y89eOA/videos"
-  },
-  {
-    "name": "연금 받는 형",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCT_-hLYlO4rlbvccX1eMD_w/videos"
-  },
-  {
-    "name": "경제한숟깔",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCRVgoiaJ8tCbSknBlyIr_SQ/videos"
-  },
-  {
-    "name": "감동대학",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC0dasNNpmkNDs6G3wkdqMAg/videos"
-  },
-  {
-    "name": "감동아파트",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCmVi-RrIbeMAut_Jji2W__Q/videos"
-  },
-  {
-    "name": "한국의 자존심",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCZG2xerRD8cMZC2UJGztM_A/videos"
-  },
-  {
-    "name": "새파란 경제",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCX_pKKqKCULJHf5mKA6rSmA/videos"
-  },
-  {
-    "name": "데일머니",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC0j8HqSkiTa9rdyWUConeGA/videos"
-  },
-  {
-    "name": "국뽕홀릭",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCvfUWE6bpqask2-nGSDXeNA/videos"
-  },
-  {
-    "name": "오픈랩TV",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC_rVWUcJGwLC41LH2cVN7FA/videos"
-  },
-  {
-    "name": "경제한눈",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC081-ID_nhLyzNFtpCAhnFA/videos"
-  },
-  {
-    "name": "찬란한 삶의 기록",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCEczDso_IPY2A_PztmMeCAw/videos"
-  },
-  {
-    "name": "대한 한수",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCoPiI9khOWau9j3GPZ56X5g/videos"
-  },
-  {
-    "name": "인생2막 경제노트",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCnyULqbW8dbIHO_jQTXXQmA/videos"
-  },
-  {
-    "name": "속삭이는경제학",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCBGWEvB7VjjA2JTvwV0JZYQ/videos"
-  },
-  {
-    "name": "카라쨩",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCAtJu9lyIMYzP3yvbpGj06Q/videos"
-  },
-  {
-    "name": "지구촌리포트",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCAlEkyAfK71hS1STAH6bFEg/videos"
-  },
-  {
-    "name": "mads winter",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCcU156xM3AzL3yRgspj9L7g/videos"
-  },
-  {
-    "name": "경제의 울타리",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCeWcwaB0LdQjW9YRR4oiM8Q/videos"
-  },
-  {
-    "name": "머니프렌즈",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC71EGNV2mkUavJYvu-uWH8g/videos"
-  },
-  {
-    "name": "모롱월드 - 세상이 돌아가는 이야기",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCk9KZlIqewsLGil9Ixl4bCg/videos"
-  },
-  {
-    "name": "경제포커스",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCM4pNcjNnWcMH0CQRhWurJg/videos"
-  },
-  {
-    "name": "새싹경제학",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCErWbbR5conEAOj_i2wUNWQ/videos"
-  },
-  {
-    "name": "마루의 경제학",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC1ExpDr5R7OxTD0MImEO18w/videos"
-  },
-  {
-    "name": "한국초격차경제",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCYKIBZnriMc1IohU8Le5rtg/videos"
-  },
-  {
-    "name": "돈의 흐름",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCGkPJ595UNfwiMpODMv8kiA/videos"
-  },
-  {
-    "name": "기업실록",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC-m8cqXAh4ah_jR6LrvIyLA/videos"
-  },
-  {
-    "name": "경제 참견소",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCK_U_kclhlfMDlrCPnZFIfA/videos"
-  },
-  {
-    "name": "경제K파워",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC9nsOW6kjX1sDG6MIt4eiJg/videos"
-  },
-  {
-    "name": "경제학일번지",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCi47LtMbpvf4y9tCT3WrbWQ/videos"
-  },
-  {
-    "name": "세상천지",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC0Vt_TfId217rJXeFZtindA/videos"
-  },
-  {
-    "name": "잡식왕",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCtCp1dJ0QSuFMc8Z4M7g5LQ/videos"
-  },
-  {
-    "name": "감동의방",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCBjEVVJTzDRZkfzTebzOXLg/videos"
-  },
-  {
-    "name": "하루빨리경제학",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCr5Kwk79-o57rSScqOKnCCQ/videos"
-  },
-  {
-    "name": "한국백서",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCYuFg7FV_D4n69Irg409jyg/videos"
-  },
-  {
-    "name": "투자한잔",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCH57TVMKyrp-gmEKQRr7d6Q/videos"
-  },
-  {
-    "name": "경제참견쟁이",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC0mAad1Kb_Rt7bqw_94rs1g/videos"
-  },
-  {
-    "name": "경제비타민",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCPwsULoI7GbJQpiBlnPn3Bw/videos"
-  },
-  {
-    "name": "실전경제",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCJGGijrbXvlTQ3hIAyK-pFg/videos"
-  },
-  {
-    "name": "경제콜렉터",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCA4rCVsO0EqZBVLU-ysSvBw/videos"
-  },
-  {
-    "name": "날씨환경청",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCYtssJbUBFho1AY9ixu6McA/videos"
-  },
-  {
-    "name": "스케치 경제학",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCDF8nSX72UYN-KL11EzSWPg/videos"
-  },
-  {
-    "name": "손바닥경제",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCju_tjw3QV15l6B6ZvCygBA/videos"
-  },
-  {
-    "name": "경제히어로",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC2WWPwVaPOfvnWHVmnjNvOA/videos"
-  },
-  {
-    "name": "꾸준한 경제",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCtAfLywLQHFG_83zCuhDYrA/videos"
-  },
-  {
-    "name": "경제수첩",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC8PEz1kF-8WLaTc8E7k8wpQ/videos"
-  },
-  {
-    "name": "쿨한 경제학",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCKcs2GxV73M_-L_F5138xPA/videos"
-  },
-  {
-    "name": "노바: 와일드",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC0c8BjZQ-0Gf1LA7JM-ul5Q/videos"
-  },
-  {
-    "name": "똑소리나는 경제",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCDyYa5W3irNM3dDpajC9EWw/videos"
-  },
-  {
-    "name": "오늘을 말하다",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCfPF5iRUPExSHkCO9zayEfA/videos"
-  },
-  {
-    "name": "초격차경제",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCi-LStu7-eNrQihqni9zGjA/videos"
-  },
-  {
-    "name": "돈의 이야기",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC7tjLJdvbBVz4Ac0SC2jqOA/videos"
-  },
-  {
-    "name": "짜릿한경제학",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCRzL-raJPjMSf2x20r5Q0yw/videos"
-  },
-  {
-    "name": "우리가 몰랐던 경제",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCisKM7ZTMt5N0nkKMPHtijg/videos"
-  },
-  {
-    "name": "경제학TV",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCihfvDL8-2_laUcpdOrVozA/videos"
-  },
-  {
-    "name": "성실경제학",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC2yALkOs2FomlJW3KY1tz5Q/videos"
-  },
-  {
-    "name": "대한민국경제의힘",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCEeZjBqwtLkmmV3xLCvVvkQ/videos"
-  },
-  {
-    "name": "경제를 알아야",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCmgSAH0b5tzh5KkJjZBUHBw/videos"
-  },
-  {
-    "name": "금융의 권력",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCsqc50L29B7B_jFdbiNu7BA/videos"
-  },
-  {
-    "name": "경제 이야기꾼",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCUFGxD1Pteh0ezZ9hrx-zXw/videos"
-  },
-  {
-    "name": "신용마스터",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC0xf4yd7svvN94NGM5BVQUg/videos"
-  },
-  {
-    "name": "경제실험실",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCtF0zCkZKQFZf12_dScOxgQ/videos"
-  },
-  {
-    "name": "한뼘경제",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCLcGV_blilJlK7dqcsSwz3g/videos"
-  },
-  {
-    "name": "더시프트",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC-1RcfOBILQRgMzazGICiTw/videos"
-  },
-  {
-    "name": "퇴근후 경제학",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCt5-zOmdbbPve-KEQS4r-hg/videos"
-  },
-  {
-    "name": "레몬경제학",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC9KwB5HFhQEAiTb3M3plb_A/videos"
-  },
-  {
-    "name": "생생반응",
-    "type": "해외반응, 시사·국뽕",
-    "categories": [
-      "시사",
-      "국뽕"
-    ],
-    "url": "https://www.youtube.com/channel/UCuXyU2sGtQLnCiQkYjTb_wg/videos"
-  },
-  {
-    "name": "글로벌한국",
-    "type": "해외반응, 시사·국뽕",
-    "categories": [
-      "시사",
-      "국뽕"
-    ],
-    "url": "https://www.youtube.com/channel/UCvZhBe0Of9gbevwYhqkfeKw/videos"
-  },
-  {
-    "name": "한국찐반응",
-    "type": "해외반응, 시사·국뽕",
-    "categories": [
-      "시사",
-      "국뽕"
-    ],
-    "url": "https://www.youtube.com/channel/UCsvPNw8nTRonXF1lj-crXeQ/videos"
-  },
-  {
-    "name": "한파주의보",
-    "type": "해외반응, 시사·국뽕",
-    "categories": [
-      "시사",
-      "국뽕"
-    ],
-    "url": "https://www.youtube.com/channel/UCeE39SZaTlXeMk7O97g7tBQ/videos"
-  },
-  {
-    "name": "한국은말한다",
-    "type": "해외반응, 시사·국뽕",
-    "categories": [
-      "시사",
-      "국뽕"
-    ],
-    "url": "https://www.youtube.com/channel/UC8sgbEA0dCnWEFSDWFB537g/videos"
-  },
-  {
-    "name": "프레임드",
-    "type": "해외반응, 시사·국뽕",
-    "categories": [
-      "시사",
-      "국뽕"
-    ],
-    "url": "https://www.youtube.com/channel/UCpVHSYZKJYSaMvn5kgmdteQ/videos"
-  },
-  {
-    "name": "감동노다지",
-    "type": "해외반응, 시사·국뽕",
-    "categories": [
-      "시사",
-      "국뽕"
-    ],
-    "url": "https://www.youtube.com/channel/UC_GXtoObGKHX0uy5OIMaXlQ/videos"
-  },
-  {
-    "name": "코리아와우",
-    "type": "해외반응, 시사·국뽕",
-    "categories": [
-      "시사",
-      "국뽕"
-    ],
-    "url": "https://www.youtube.com/channel/UCL4swr6pYfgyCUKrLF15kEg/videos"
-  },
-  {
-    "name": "우리동네경제",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC-VpZid7uwiWld95uUjaYxw/videos"
-  },
-  {
-    "name": "쩐의경제학",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCGaisflfF5K5swSt2LAqLeg/videos"
-  },
-  {
-    "name": "우리의경제학",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCGCrs-Z35veRmRpCdw2_n2A/videos"
-  },
-  {
-    "name": "역사본능",
-    "type": "양산형, 역사·경제",
-    "categories": [
-      "경제",
-      "역사"
-    ],
-    "url": "https://www.youtube.com/channel/UCrpXhvqu7QKFIEOPeaA0aqA/videos"
-  },
-  {
-    "name": "지구촌경제학",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCqpAn755pnOKDEm5WW9kACA/videos"
-  },
-  {
-    "name": "재미주의",
-    "type": "대형",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCjhd8t2btm4VP10Pn7Vvv7w/videos"
-  },
-  {
-    "name": "백수경제학",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCz7XGdI4lN-Oo3u0hP5g4Qg/videos"
-  },
-  {
-    "name": "경제박사",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC16afF19sIGTcCi9Nfuokgw/videos"
-  },
-  {
-    "name": "경제한겹",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCzMtuaVvgtLXYBP_U10J0GQ/videos"
-  },
-  {
-    "name": "경제팡팡tv",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCTy_Hqtk2kPGFUu7E0EE3gw/videos"
-  },
-  {
-    "name": "경제학 진두부",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCeufdrZKlJzS1wWqVnUNSyA/videos"
-  },
-  {
-    "name": "사는게 경제",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCMGMs2pw_uVMxA3AnbDG0qw/videos"
-  },
-  {
-    "name": "돈맥짚기",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCIzrWAE3U-aYl5cgh9qTydg/videos"
-  },
-  {
-    "name": "이창민TV",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCyifrBCORwFq1Zcm9qJBMDA/videos"
-  },
-  {
-    "name": "안성빈TV",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCi4P7edBnaFplv3Bv_au4Cw/videos"
-  },
-  {
-    "name": "네가사는세상",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCsEZej_nE7BuTQ95s5kRevg/videos"
-  },
-  {
-    "name": "내가 반한 한국",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCBUpw-qKaxJYN95i2Y7GgUg/videos"
-  },
-  {
-    "name": "경제야뭐하니",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCW_P6WdNKlb18hv57FdwEBg/videos"
-  },
-  {
-    "name": "까치가 물어온 경제",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCUi1ph0rJYKKgtyg3T4nY8g/videos"
-  },
-  {
-    "name": "K브리핑",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCAUTgBA8hKc1bPK59g1pS-g/videos"
-  },
-  {
-    "name": "단독튜브",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC0julKgIDzqKV0T6aabO5bA/videos"
-  },
-  {
-    "name": "경제센스",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCWVZnnyCyURnEZa5kwS3r4w/videos"
-  },
-  {
-    "name": "숨결기록",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCqPMEBS7fo9HEj8x-AJM0gQ/videos"
-  },
-  {
-    "name": "돈의 맥락",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCeFiKG5t8-yIRiXW4cMj6fA/videos"
-  },
-  {
-    "name": "퇴근길 부동산",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC1dBBhK-q8aOd4WNVHiAqGg/videos"
-  },
-  {
-    "name": "대륙의 속내",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCWXRf0523yYkUs-RA2w9uyg/videos"
-  },
-  {
-    "name": "중국의 민낯",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCLuqjGLVFSUOq9KVvDfWkvA/videos"
-  },
-  {
-    "name": "누군가의 인생",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCdAioKB2VIaD_Yzl7fJCE5Q/videos"
-  },
-  {
-    "name": "지정학연구소",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCwD_xccmY2wv4j8VNZ5sv3A/videos"
-  },
-  {
-    "name": "제국 그 후",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCq4kNlL-jDxq0EG6nILxcQw/videos"
-  },
-  {
-    "name": "잡학도깨비",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC7vBbUB_NAIZpkVeezzODaA/videos"
-  },
-  {
-    "name": "돈맥경제TV",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCP25nEyPIBxqCaorxTS54Cg/videos"
-  },
-  {
-    "name": "경제탐정호호씨",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCFRPrF4ruRAuA3fFem1PF5Q/videos"
-  },
-  {
-    "name": "숫자 뒤의 세상",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCoqNBF3EdDjL5cV0t6Ygl7A/videos"
-  },
-  {
-    "name": "돈흐르네",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC8I5cG7D0BbUPdwoCaG_-CA/videos"
-  },
-  {
-    "name": "지식오케이",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCw5Ngyag_BJNC9LMgN2vXiQ/videos"
-  },
-  {
-    "name": "하마트",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC2ZkSr3_UGYS3C9_U5a7mmQ/videos"
-  },
-  {
-    "name": "칩스앤뉴스",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCU9Zb3X-UOVEy1I_pgyeK5g/videos"
-  },
-  {
-    "name": "경제의 민낯",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCqZYLbUNZBKStZYZWkSTJoA/videos"
-  },
-  {
-    "name": "상상지식",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCHb643fmgqYjl0uKMMwJHVA/videos"
-  },
-  {
-    "name": "이 경제가 알고싶다",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCKnmRjtoj2QGxbwZO0XdloA/videos"
-  },
-  {
-    "name": "지식부엉이",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCzXV3Np_oXOFLcmeOg29BXQ/videos"
-  },
-  {
-    "name": "숨은장부",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCeYystGKhgTdKtDSMRO-bZQ/videos"
-  },
-  {
-    "name": "감탄경제",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC9xZPdzjrXwBWUi_ZAqr3Xg/videos"
-  },
-  {
-    "name": "경제분석가",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCbPL7eTVuEgiQoPFciF3thg/videos"
-  },
-  {
-    "name": "빛나는1분",
-    "type": "양산형, IT",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCfB_LxSkI9eCp4tCPuj4rJQ/videos"
-  },
-  {
-    "name": "이유채집",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCEZPFO6M5RlkoUMfXT2FEXA/videos"
-  },
-  {
-    "name": "일어나자 코리아",
-    "type": "양산형, 해외반응",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCWQK5G-9VKkPMaIgt1oaTiw/videos"
-  },
-  {
-    "name": "빠꼼경제",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCpFgkHCSjutpIijm5Py1ChQ/videos"
-  },
-  {
-    "name": "쉬운경제톡톡",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCeNNEJ2P1oWiTY9x4h3Dy-A/videos"
-  },
-  {
-    "name": "부자들의 경제학",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC9tFiiEcqR66b3WDMX9LzrQ/videos"
-  },
-  {
-    "name": "모둠경제",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCkH-bwQ51ZCyYDWQLKKdYmA/videos"
-  },
-  {
-    "name": "코리아단골",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCEhugCW9P1-Ax137y6-F3Qg/videos"
-  },
-  {
-    "name": "넥스트스코프",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCw7ksiY1HdMcUBH0N5Hrk4Q/videos"
-  },
-  {
-    "name": "한류특파원",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCn72zVvNFgTkib1UgL0XvKQ/videos"
-  },
-  {
-    "name": "압도적K",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC96qf-1Mr-n7IqUC3BeganA/videos"
-  },
-  {
-    "name": "경제두둥",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCW1p4PyO1k21EW6FMDq0nYg/videos"
-  },
-  {
-    "name": "K뷰티국대템",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCKwZZ2p7-O7w_fjkAYiWXXg/videos"
-  },
-  {
-    "name": "경제콜라주",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC9SWL9MQnkNbqJzalmOX_4Q/videos"
-  },
-  {
-    "name": "경제한바퀴",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC5tYcKHZ_63Ykr1o9CtGYYg/videos"
-  },
-  {
-    "name": "돈맥상통",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCwbeqqZEA2fWAgjFTKd1OtQ/videos"
-  },
-  {
-    "name": "이슈한바퀴",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCO56pNN228bw3xRCpqu5-cQ/videos"
-  },
-  {
-    "name": "어쩌다보니 이원장",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCjRXuMh8IIjhu8-fXRhaxQQ/videos"
-  },
-  {
-    "name": "역전경제학",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCxIznUM-09V33XXvzVEH4Pg/videos"
-  },
-  {
-    "name": "역사 속으로",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCvk7riWXYWxPYJ5DvYvcf4Q/videos"
-  },
-  {
-    "name": "경제감정소",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCmim0JbstPcKkJH5facm2bQ/videos"
-  },
-  {
-    "name": "경제부검실",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UC66aMQL9z_Se0zQqW3zUTdw/videos"
-  },
-  {
-    "name": "세계경제사",
-    "type": "양산형, 경제",
-    "categories": [
-      "경제"
-    ],
-    "url": "https://www.youtube.com/channel/UCQDUE7_SVpGgHMoIShtmGRg/videos"
-  },
-  {
-    "cid": "UCEBbdZMdMMTJ3J03506JCJQ",
-    "name": "이코로그",
-    "url": "https://www.youtube.com/channel/UCEBbdZMdMMTJ3J03506JCJQ",
-    "tier": "S-신생",
-    "subs": 2420,
-    "avg_views": 1981,
-    "top5_30d": 138000,
-    "explosion_threshold": 8000,
-    "poll_interval_min": 15,
-    "poll_minutes": 60,
-    "related_channels": [],
-    "added_at": "2026-11-22",
-    "added_note": "신비 몰락 결 · 꿀벌/양봉 56만(11/20) · 사용자 컨펌 11/22"
-  },
-  {
-    "cid": "UCniTYl98JlclnIx_Bpsn9qg",
-    "name": "일해볼까",
-    "url": "https://www.youtube.com/channel/UCniTYl98JlclnIx_Bpsn9qg",
-    "tier": "S-신생",
-    "subs": 2920,
-    "avg_views": 141000,
-    "top5_30d": 408800,
-    "explosion_threshold": 423000,
-    "poll_interval_min": 15,
-    "poll_minutes": 60,
-    "related_channels": [],
-    "added_at": "2026-11-24",
-    "added_note": "벤치 610196회 · \"월 700 번다더니\" 56세 퇴직자가 탑차 사서 택배 1년 해보니, 택 · 사용자 컨펌 11/24"
-  },
-  {
-    "cid": "UClQvtnp9WSaZZIQG09xYWaA",
-    "name": "한판뒤집기",
-    "url": "https://www.youtube.com/channel/UClQvtnp9WSaZZIQG09xYWaA",
-    "tier": "S-신생",
-    "subs": 1840,
-    "avg_views": 742,
-    "top5_30d": 271800,
-    "explosion_threshold": 8000,
-    "poll_interval_min": 15,
-    "poll_minutes": 60,
-    "related_channels": [],
-    "added_at": "2026-11-24",
-    "added_note": "벤치 1266174회 · 싸다고 BYD 산 한국 사람들, 1년 뒤 정비소에서 받아 든 견적과 내  · 사용자 컨펌 11/24"
-  },
-  {
-    "cid": "UCXKNmGWg8VKGXUFKh_rkxBw",
-    "name": "맵피셜 Mapficial",
-    "url": "https://www.youtube.com/channel/UCXKNmGWg8VKGXUFKh_rkxBw",
-    "tier": "S-신생",
-    "subs": 3750,
-    "avg_views": 854,
-    "top5_30d": 244160,
-    "explosion_threshold": 8000,
-    "poll_interval_min": 15,
-    "poll_minutes": 60,
-    "related_channels": [],
-    "added_at": "2026-11-24",
-    "added_note": "벤치 1201454회 · 왜 기술은 되는데 제주 해저터널은 19년째 안 뚫릴까요? · 사용자 컨펌 11/24"
-  },
-  {
-    "cid": "UCHT4nlvrOYNbM4yfmQVF2Bw",
-    "name": "경제파워",
-    "url": "https://www.youtube.com/channel/UCHT4nlvrOYNbM4yfmQVF2Bw",
-    "tier": "S-신생",
-    "subs": 1590,
-    "avg_views": 451,
-    "top5_30d": 221795,
-    "explosion_threshold": 8000,
-    "poll_interval_min": 15,
-    "poll_minutes": 60,
-    "related_channels": [],
-    "added_at": "2026-11-24",
-    "added_note": "벤치 403077회 · 연봉 4억 줘도 안 온다｜돈을 많이 줘도 안 가는 직업 TOP5 · 사용자 컨펌 11/24"
-  },
-  {
-    "cid": "UCokow6bkDDuWF3NXQDMXQ9g",
-    "name": "국뽕특파원",
-    "url": "https://www.youtube.com/channel/UCokow6bkDDuWF3NXQDMXQ9g",
-    "tier": "S-신생",
-    "subs": 2130,
-    "avg_views": 1950,
-    "top5_30d": 170340,
-    "explosion_threshold": 8000,
-    "poll_interval_min": 15,
-    "poll_minutes": 60,
-    "related_channels": [],
-    "added_at": "2026-11-24",
-    "added_note": "벤치 689101회 · 프랑스 1위 방송 TF1 한국 특집에 프랑스인들 \"이건 미래예요, 우리보 · 사용자 컨펌 11/24"
-  },
-  {
-    "cid": "UCXaHB274YQ_V3IHxpvR85iQ",
-    "name": "지식 드림",
-    "url": "https://www.youtube.com/channel/UCXaHB274YQ_V3IHxpvR85iQ",
-    "tier": "A-신생",
-    "subs": 734,
-    "avg_views": 2700,
-    "top5_30d": 143440,
-    "explosion_threshold": 8100,
-    "poll_interval_min": 15,
-    "poll_minutes": 60,
-    "related_channels": [],
-    "added_at": "2026-11-24",
-    "added_note": "벤치 509454회 · 북미와 남미 사이 100km에만, 100년째 길이 없는 이유 · 사용자 컨펌 11/24"
-  },
-  {
-    "cid": "UCrXsxGNxToYFOgmTeq6RfsQ",
-    "name": "돈의 거울",
-    "url": "https://www.youtube.com/channel/UCrXsxGNxToYFOgmTeq6RfsQ",
-    "tier": "A-신생",
-    "subs": 2470,
-    "avg_views": 1550,
-    "top5_30d": 94200,
-    "explosion_threshold": 8000,
-    "poll_interval_min": 15,
-    "poll_minutes": 60,
-    "related_channels": [],
-    "added_at": "2026-11-24",
-    "added_note": "벤치 172240회 · 중국이 한국만큼은 꼭 붙잡으려는 이유, 10년 막던 문을 먼저 열었다 · 사용자 컨펌 11/24"
-  },
-  {
-    "cid": "UCwkasJ7WR2dX1-P_QGPx9Kg",
-    "name": "세컨드커브",
-    "url": "https://www.youtube.com/channel/UCwkasJ7WR2dX1-P_QGPx9Kg",
-    "tier": "A-신생",
-    "subs": 1160,
-    "avg_views": 45450,
-    "top5_30d": 84580,
-    "explosion_threshold": 136350,
-    "poll_interval_min": 15,
-    "poll_minutes": 60,
-    "related_channels": [],
-    "added_at": "2026-11-24",
-    "added_note": "벤치 134912회 · 리트 만점도 세무사 수석도 AI였다… 머스크가 10년 전 아이들을 학교에 · 사용자 컨펌 11/24"
-  },
-  {
-    "cid": "UCWWkp7AM5J8UoE6u-WRr5Zg",
-    "name": "나",
-    "url": "https://www.youtube.com/channel/UCWWkp7AM5J8UoE6u-WRr5Zg",
-    "tier": "A-신생",
-    "subs": 1950,
-    "avg_views": 1600,
-    "top5_30d": 76800,
-    "explosion_threshold": 8000,
-    "poll_interval_min": 15,
-    "poll_minutes": 60,
-    "related_channels": [],
-    "added_at": "2026-11-24",
-    "added_note": "벤치 320723회 · 대한민국 고층 아파트 지금 다 감추고있어요 · 사용자 컨펌 11/24"
-  },
-  {
-    "cid": "UCREiB4XJN96Di8sX8jSWg7Q",
-    "name": "민트경제학",
-    "url": "https://www.youtube.com/channel/UCREiB4XJN96Di8sX8jSWg7Q",
-    "tier": "A-신생",
-    "subs": 5600,
-    "avg_views": 4150,
-    "top5_30d": 76000,
-    "explosion_threshold": 12450,
-    "poll_interval_min": 15,
-    "poll_minutes": 60,
-    "related_channels": [],
-    "added_at": "2026-11-24",
-    "added_note": "벤치 229622회 · \"이걸 한국이 먼저 했다고?\" 외국이 놀라서 따라 한 한국 발상 TOP7 · 사용자 컨펌 11/24"
-  },
-  {
-    "cid": "UCsWNxt4u1wLVh-qNup8UnxA",
-    "name": "첫번째경제학",
-    "url": "https://www.youtube.com/channel/UCsWNxt4u1wLVh-qNup8UnxA",
-    "tier": "B-신생",
-    "subs": 378,
-    "avg_views": 301,
-    "top5_30d": 57860,
-    "explosion_threshold": 8000,
-    "poll_interval_min": 15,
-    "poll_minutes": 60,
-    "related_channels": [],
-    "added_at": "2026-11-24",
-    "added_note": "벤치 145212회 · 일본은 경트럭, 미국은 픽업인데, 왜 한국만 온 나라가 1톤 포터를 탈까 · 사용자 컨펌 11/24"
-  },
-  {
-    "cid": "UC1svPlZhZkFROW5WseKgI7A",
-    "name": "김지호의 공간문해력",
-    "url": "https://www.youtube.com/channel/UC1svPlZhZkFROW5WseKgI7A",
-    "tier": "S",
-    "subs": 38900,
-    "avg_views": 135500,
-    "top5_30d": 717000,
-    "explosion_threshold": 406500,
-    "poll_interval_min": 15,
-    "poll_minutes": 60,
-    "related_channels": [],
-    "added_at": "2026-11-25",
-    "added_note": "벤치 2579630회 · “팔고 싶어도 안 팔립니다” 내 집이 노후를 망치는 소름 돋는 이유 · 사용자 컨펌 11/25"
-  },
-  {
-    "cid": "UCiYP2Q5nQApZKA5MyJ4wlZQ",
-    "name": "세계별별",
-    "url": "https://www.youtube.com/channel/UCiYP2Q5nQApZKA5MyJ4wlZQ",
-    "tier": "S-신생",
-    "subs": 11400,
-    "avg_views": 2150,
-    "top5_30d": 212280,
-    "explosion_threshold": 8000,
-    "poll_interval_min": 15,
-    "poll_minutes": 60,
-    "related_channels": [],
-    "added_at": "2026-11-25",
-    "added_note": "벤치 1005283회 · 항공모함보다 큰 488m 선체로 태풍 치는 바다 위에서 천연가스를 액화하 · 사용자 컨펌 11/25"
-  },
-  {
-    "cid": "UCjto4Ndad-CRo3KzNvo6q_w",
-    "name": "우아한 경제",
-    "url": "https://www.youtube.com/channel/UCjto4Ndad-CRo3KzNvo6q_w",
-    "tier": "S-신생",
-    "subs": 3340,
-    "avg_views": 33000,
-    "top5_30d": 180400,
-    "explosion_threshold": 99000,
-    "poll_interval_min": 15,
-    "poll_minutes": 60,
-    "related_channels": [],
-    "added_at": "2026-11-25",
-    "added_note": "벤치 387602회 · \"촌스럽다고 조롱하더니?\" 코트만 입던 유럽 사람들, 지금 한국 롱패딩  · 사용자 컨펌 11/25"
-  },
-  {
-    "cid": "UCtBDC3k1s5_azaIyETeyrYQ",
-    "name": "경제꾸욱",
-    "url": "https://www.youtube.com/channel/UCtBDC3k1s5_azaIyETeyrYQ",
-    "tier": "A-신생",
-    "subs": 640,
-    "avg_views": 1700,
-    "top5_30d": 95660,
-    "explosion_threshold": 8000,
-    "poll_interval_min": 15,
-    "poll_minutes": 60,
-    "related_channels": [],
-    "added_at": "2026-11-25",
-    "added_note": "벤치 381043회 · \"우린 다 빚쟁이 됐습니다\" 주말마다 횟집 줄 서던 바닷가 포구·어시장  · 사용자 컨펌 11/25"
-  },
-  {
-    "cid": "UCGYocB46gJC6Q4XvD4WfrfQ",
-    "name": "지식챔프",
-    "url": "https://www.youtube.com/channel/UCGYocB46gJC6Q4XvD4WfrfQ",
-    "tier": "A-신생",
-    "subs": 585,
-    "avg_views": 679,
-    "top5_30d": 69260,
-    "explosion_threshold": 8000,
-    "poll_interval_min": 15,
-    "poll_minutes": 60,
-    "related_channels": [],
-    "added_at": "2026-11-25",
-    "added_note": "벤치 284193회 · 중국의 최대 미스터리 한국을 끝내 정복하지 못했던 진짜 이유 · 사용자 컨펌 11/25"
-  },
-  {
-    "cid": "UCCskOmXHWJZSsGN1uz6eDfQ",
-    "name": "경제를 알리자",
-    "url": "https://www.youtube.com/channel/UCCskOmXHWJZSsGN1uz6eDfQ",
-    "tier": "A",
-    "subs": 15600,
-    "avg_views": 25500,
-    "top5_30d": 62200,
-    "explosion_threshold": 76500,
-    "poll_interval_min": 15,
-    "poll_minutes": 60,
-    "related_channels": [],
-    "added_at": "2026-11-25",
-    "added_note": "벤치 549540회 · 황금알 낳던 1등 렌터카에 백화점까지 싹 다 처분? 요즘 롯데에 벌어지고 · 사용자 컨펌 11/25"
-  },
-  {
-    "cid": "UCnOVqafCVN7EtDGaCDJrNvQ",
-    "name": "김태호의 집중분석",
-    "url": "https://www.youtube.com/channel/UCnOVqafCVN7EtDGaCDJrNvQ",
-    "tier": "B-신생",
-    "subs": 1390,
-    "avg_views": 453,
-    "top5_30d": 39140,
-    "explosion_threshold": 8000,
-    "poll_interval_min": 15,
-    "poll_minutes": 60,
-    "related_channels": [],
-    "added_at": "2026-11-25",
-    "added_note": "벤치 169992회 · 유럽 미국에서 중국산 대신 새로운 한국 TV에 열광하는 진짜 이유. · 사용자 컨펌 11/25"
-  },
-  {
-    "cid": "UCS2zlYjPWw1B3qb5Yz2KOsw",
-    "name": "알짜 생활경제",
-    "url": "https://www.youtube.com/channel/UCS2zlYjPWw1B3qb5Yz2KOsw",
-    "tier": "B-신생",
-    "subs": 760,
-    "avg_views": 1100,
-    "top5_30d": 49320,
-    "explosion_threshold": 8000,
-    "poll_interval_min": 15,
-    "poll_minutes": 60,
-    "related_channels": [],
-    "added_at": "2026-11-26",
-    "added_note": "벤치 91,045회 · 불황일수록 돈 버는 실속 업종 TOP 5 · 사용자 컨펌 11/26"
-  },
-  {
-    "cid": "UC0Yo6jzAv4ZSgzy2XE_OKQQ",
-    "name": "일파만파tv",
-    "url": "https://www.youtube.com/channel/UC0Yo6jzAv4ZSgzy2XE_OKQQ",
-    "tier": "A-신생",
-    "subs": 2910,
-    "avg_views": 2000,
-    "top5_30d": 64680,
-    "explosion_threshold": 8000,
-    "poll_interval_min": 15,
-    "poll_minutes": 60,
-    "related_channels": [],
-    "added_at": "2026-11-27",
-    "added_note": "벤치 207937회 · \"정미소에서 태워 버리던 왕겨가 반도체·배터리 핵심 소재였습니다\" 흔해  · 사용자 컨펌 11/27"
-  },
-  {
-    "cid": "UCu1LVsXvLCFnhmfUZemmOEA",
-    "name": "이유랩",
-    "url": "https://www.youtube.com/channel/UCu1LVsXvLCFnhmfUZemmOEA",
-    "tier": "B-신생",
-    "subs": 97,
-    "avg_views": 519,
-    "top5_30d": 30341,
-    "explosion_threshold": 8000,
-    "poll_interval_min": 15,
-    "poll_minutes": 60,
-    "related_channels": [],
-    "added_at": "2026-11-27",
-    "added_note": "벤치 137813회 · 2000억 넣고 석 달 반 만에 또 휴업… 홈플러스는 왜 물건 살 돈이  · 사용자 컨펌 11/27"
-  }
+ {
+  "name": "주식원샷",
+  "type": "일반, 뉴스",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCIh431O7x00rZke3oNBuRRA/videos"
+ },
+ {
+  "name": "경제 원탑",
+  "type": "일반, 뉴스",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCDjaj6eENGMvgIXfeRErPmA/videos"
+ },
+ {
+  "name": "세계경제 돋보기",
+  "type": "일반, 뉴스",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCMyh92T40NDc9KU48fwvZ1g/videos"
+ },
+ {
+  "name": "머니인사이드",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "지식"
+  ],
+  "url": "https://www.youtube.com/@moneyinside7/videos"
+ },
+ {
+  "name": "손에잡히는경제",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCiYbaVEODktcsh09454Grow/videos"
+ },
+ {
+  "name": "머니코믹스",
+  "type": "대형",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCJo6G1u0e_-wS-JQn3T-zEw/videos"
+ },
+ {
+  "name": "만약에 머니",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCSqFJxc0zYKLTr2IwFth2pA/videos"
+ },
+ {
+  "name": "얄궂은 경제학",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC2JEVexKegalan4xSKjVQ0g/videos"
+ },
+ {
+  "name": "경제대부",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCGCErZ-T_s7EBNwCaVPL3MA/videos"
+ },
+ {
+  "name": "경제월드",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC69XUaMNFTEQrzEX9o9mzlg/videos"
+ },
+ {
+  "name": "경제왕토끼",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCAjzp7zDnyxMqR3kOfFd78g/videos"
+ },
+ {
+  "name": "손안의 경제학",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCgwHXvgQz4CJ9fs_qMJY61Q/videos"
+ },
+ {
+  "name": "머니 크래시",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCKRghMaUe3TgBhC3HTGpkng/videos"
+ },
+ {
+  "name": "경제균열",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCvY9E3Qsl8po5KHFx6_RSYw/videos"
+ },
+ {
+  "name": "경제읽음이",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCVc2lEXhZ9-xogfmjQZ9P2w/videos"
+ },
+ {
+  "name": "미니경제학",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCGJpC3KxPtAmEpUR1m3SitQ/videos"
+ },
+ {
+  "name": "모두의 경제학",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCr3YuOKqZeeMWStpeIOsu6g/videos"
+ },
+ {
+  "name": "방구석 경제학",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC7MYJo2LuhYBodjt3BTLyQw/videos"
+ },
+ {
+  "name": "만화 경제학",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCOrRuK7IJq1a7scuEPYIm3w/videos"
+ },
+ {
+  "name": "농부의 경제학",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCsYEheohThz9KQz8K4S2KXA/videos"
+ },
+ {
+  "name": "탐정 경제학",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCdaNdGLg6zwyBThOdyJY4rw/videos"
+ },
+ {
+  "name": "집구석경제학",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCdA_ovMcYiNgbkf4624Tbxw/videos"
+ },
+ {
+  "name": "새싹경제학",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/@%EC%83%88%EC%8B%B9%EA%B2%BD%EC%A0%9C%ED%95%99/videos"
+ },
+ {
+  "name": "럭키경제학",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCVyp8N1xXhPY3yNNjXuiMmw/videos"
+ },
+ {
+  "name": "클릭 경제학",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/@%ED%81%B4%EB%A6%AD%EA%B2%BD%EC%A0%9C%ED%95%99/videos"
+ },
+ {
+  "name": "솔직한 경제학",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/@%EC%86%94%EC%A7%81%ED%95%9C%EA%B2%BD%EC%A0%9C%ED%95%99/videos"
+ },
+ {
+  "name": "원가 공개 경제학",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/@%EC%9B%90%EA%B0%80%EA%B3%B5%EA%B0%9C%EA%B2%BD%EC%A0%9C%ED%95%99/videos"
+ },
+ {
+  "name": "준의경제학",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/@jun_Economic_Note/videos"
+ },
+ {
+  "name": "궁금한경제학",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/@%EA%B6%81%EA%B8%88%ED%95%9C%EA%B2%BD%EC%A0%9C%ED%95%99TV/videos"
+ },
+ {
+  "name": "퐁퐁퐁경제학",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/@%ED%90%81%ED%90%81%ED%90%81%EA%B2%BD%EC%A0%9C%ED%95%99/videos"
+ },
+ {
+  "name": "코믹스 경제",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/@%EC%BD%94%EB%AF%B9%EC%8A%A4%EA%B2%BD%EC%A0%9C/videos"
+ },
+ {
+  "name": "쉽게이해되는 경제",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/@%EA%B2%8C%EC%9D%B4%ED%95%B4%ED%95%98%EB%8A%94%EA%B2%BD%EC%A0%9C/videos"
+ },
+ {
+  "name": "까칠한 밍광의 경제학",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/@%EA%B9%8C%EC%B9%A0%ED%95%9C%EB%B0%8D%EA%B4%91%EC%9D%98%EA%B2%BD%EC%A0%9C%ED%95%99/videos"
+ },
+ {
+  "name": "경제따라잡기",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/@%EC%A0%9C%EB%94%B0%EB%9D%BC%EC%9E%A1%EA%B8%B0/videos"
+ },
+ {
+  "name": "삼프로TV 3PROTV",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA/videos"
+ },
+ {
+  "name": "주식곳간TV",
+  "type": "AI",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC-EXaKpLk1Q_rsFDuvBUijA/videos"
+ },
+ {
+  "name": "안녕 경제학",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCgenwTJG6JVrfwMU5XWlaCA/videos"
+ },
+ {
+  "name": "경제우체부",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCr9ypiZp4EbjJuw2ZYB1vpQ/videos"
+ },
+ {
+  "name": "또박경제",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCdO4PK4YGt3kWavoPqwZt8Q/videos"
+ },
+ {
+  "name": "너굴경제",
+  "type": "대형",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCXD1p0ghcxXj8u4s5jYbGkw/videos"
+ },
+ {
+  "name": "골고루 경제학",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCR2242gJ23KCtXU3yEZeh2A/videos"
+ },
+ {
+  "name": "튼튼한경제",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCRBI18JmuwLD-zAnulDAPlw/videos"
+ },
+ {
+  "name": "경제엔진",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCiWWYhMh9fdWtluuenw8FdA/videos"
+ },
+ {
+  "name": "혼돈의경제학",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCpj0CzATn2UROFHBOZWs7hw/videos"
+ },
+ {
+  "name": "Behind the Economy",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCNEd5MSfrb3ZDLyg_djHasA/videos"
+ },
+ {
+  "name": "이지한 경제학",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCJlAQms1kpG_dzEoLnybQuw/videos"
+ },
+ {
+  "name": "경제해적단",
+  "type": "대형",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCn49LSg2JSP-9rXV5G2kt4A/videos"
+ },
+ {
+  "name": "웨이크업(Rethink Everything)",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCDDK_fAXMb9ilLib_sx5pCQ/videos"
+ },
+ {
+  "name": "귀로 읽는 시사&정치",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCo50Iv5SJFJEGJfZTJcCSHA/videos"
+ },
+ {
+  "name": "경제사회자",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCu69_0_kueMuY0CB6K63qlA/videos"
+ },
+ {
+  "name": "경제뒷풀이",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCXxLftv9YnegsNeV6D8DD4Q/videos"
+ },
+ {
+  "name": "경제주주",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCbeRO6fwhmqtnT8aqepI4jg/videos"
+ },
+ {
+  "name": "각자돈생",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCQyD_YNIAEN0aw9Ik8lih5A/videos"
+ },
+ {
+  "name": "부자의경제학",
+  "type": "대형",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UC1nmYBR3WmSeD0wyCLI_-Uw/videos"
+ },
+ {
+  "name": "경제만물상",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCCze68XRwXdHdSGQxQ1TL1g/videos"
+ },
+ {
+  "name": "미치는 경제학",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCZx7maKOiYcJ9VwWugLFgDw/videos"
+ },
+ {
+  "name": "부자의 투자공부",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCk3O9K0-2VDjMB0QgHgPcvQ/videos"
+ },
+ {
+  "name": "이코노노트",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCjVfe0iq7wnjo3FnVMjHxEw/videos"
+ },
+ {
+  "name": "세상 물정 경제학",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCEU5I1wsNLLcnahY9twB7jA/videos"
+ },
+ {
+  "name": "경제국밥",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UC73EoITC1GKEV_TB4umo2Xw/videos"
+ },
+ {
+  "name": "부자부모의 경제학",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCFTL909A_dW2r49DEPQCP1Q/videos"
+ },
+ {
+  "name": "경제가머니",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UC5XmsO5bAzYJldVbLdQXWYw/videos"
+ },
+ {
+  "name": "부엉이경제",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UC1lrcZf0g45fFnZxz0hPEZQ/videos"
+ },
+ {
+  "name": "하루 경제학",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCdKHZ80r_XwCsTaSdau7vpw/videos"
+ },
+ {
+  "name": "돈공부연구소",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCI58ocQJ-q_GRd9PvwOVozQ/videos"
+ },
+ {
+  "name": "실패박물관",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCLbzSbiWVtEJ85vHFmAc9Kw/videos"
+ },
+ {
+  "name": "잼있는경제",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCQre3jMZPr0veJSXandXv_Q/videos"
+ },
+ {
+  "name": "재밌는경제TV",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCFmqs529bROpBxJ_pplqolQ/videos"
+ },
+ {
+  "name": "경제상승선",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCgRdffJ7Dn_FKfJA7s8FURQ/videos"
+ },
+ {
+  "name": "사이다 경제학",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCD-EFfnqAtdGYTfmgFHj4Kw/videos"
+ },
+ {
+  "name": "경제 완전 정복",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCRsrXJ2rHjy8_z9YxZeewxw/videos"
+ },
+ {
+  "name": "주린이경제학",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCMKNGcOiDjQkroDtuCdocuQ/videos"
+ },
+ {
+  "name": "경제비책",
+  "type": "일반",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UClSOzp3K_iryaoC3CwJHrog/videos"
+ },
+ {
+  "name": "경제만 골라덕",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC0FRwf7ZjYrrKRvbaIpch2A/videos"
+ },
+ {
+  "name": "똑소리나는 경제",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCDyYa5W3irNM3dDpajC9EWw/videos"
+ },
+ {
+  "name": "경제의세계",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCJjwQKA8aMVPPh9BFb7JCbg/videos"
+ },
+ {
+  "name": "돈공부",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCqhjUTPMWpZWc7tj-KtzVyA/videos"
+ },
+ {
+  "name": "경제라는 게임",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCX-lp0E_DZgZpihv4qFrYwQ/videos"
+ },
+ {
+  "name": "경제화이팅",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCInJSOkTvEwmjzuOM0uAepQ/videos"
+ },
+ {
+  "name": "항아리 경제학",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCHRLqYp7U9uZGtgSrcp8VTA/videos"
+ },
+ {
+  "name": "경제탐험가",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC5hwbRRuNY7wP2oFwkbeSng/videos"
+ },
+ {
+  "name": "돈냄새 경제학",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCIMbYMOydA2UvDqIm9PIn4Q/videos"
+ },
+ {
+  "name": "이코노메이션",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCR629PKWsIKlq75B3n1uQ2Q/videos"
+ },
+ {
+  "name": "경제초고수",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCXwOVioPSL6T3mBvcGFuOYg/videos"
+ },
+ {
+  "name": "K-흥망노트",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCG5JAZyD62ud8g88LeK2mLw/videos"
+ },
+ {
+  "name": "지식발굴단",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCrVqJnckVKzUAvzmk1rgElQ/videos"
+ },
+ {
+  "name": "픽코리아",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC3VtLXnkUGzKMG_Y51QpwIA/videos"
+ },
+ {
+  "name": "이철진TV",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCZu4A9sck1jIIVwZcsqfGpg/videos"
+ },
+ {
+  "name": "참쉬운경제",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCwdJU77Yi98CXAGG7kzhJ2w/videos"
+ },
+ {
+  "name": "기업탐정 워니",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCumlXYF9PSAOLVab2Wf6_lA/videos"
+ },
+ {
+  "name": "이지경제학",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCT79lEUKFOq-KTr95dPCBnA/videos"
+ },
+ {
+  "name": "경제팩트",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC2YEzIl9lftcJYWBW_5ZUdQ/videos"
+ },
+ {
+  "name": "경제와지구",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCbzegIz18zlVvOkM-pEdGOA/videos"
+ },
+ {
+  "name": "세계경제이야기",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCfOhunfxnhP8H5bkNIXcg8g/videos"
+ },
+ {
+  "name": "똑똑한 경제학",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCRwGtAIx3HXTx6HjDho0cCw/videos"
+ },
+ {
+  "name": "한국 경제 24시간",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCgPV1qLhfgJ8qMkMikHwKww/videos"
+ },
+ {
+  "name": "경제단속반",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCvvZ4AODLkBt4N8N5WLXMZw/videos"
+ },
+ {
+  "name": "나는 말하고 싶다",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCb1xhBLOG6IJEf3Sb9d_hQQ/videos"
+ },
+ {
+  "name": "지정학머니",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCZsOZ5TlKea8FwHdgAzQc_g/videos"
+ },
+ {
+  "name": "한국 경제 전망",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC7hVcX6UUJkxoVLaPuiuHSw/videos"
+ },
+ {
+  "name": "UCnralZf6HjhNQuFxJyIYwLA",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCnralZf6HjhNQuFxJyIYwLA/videos"
+ },
+ {
+  "name": "UCK91jgaEiIGfeX20wxshRPQ",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCK91jgaEiIGfeX20wxshRPQ/videos"
+ },
+ {
+  "name": "똑똑하게 돈 벌기",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCEDbet_4cQqo5_8Yw2ermKg/videos"
+ },
+ {
+  "name": "비화폐 경제연구소",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCvJUidVkYmIN09zyqr59_kQ/videos"
+ },
+ {
+  "name": "정세레이더",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCxPli71Wp_vhK4WNxVUD6Gw/videos"
+ },
+ {
+  "name": "자본극장",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCEIh3u8VQOx7MInHjvz__lQ/videos"
+ },
+ {
+  "name": "경제학 최대표",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC-3Dz_X4Z7-KahK2W7_kXsQ/videos"
+ },
+ {
+  "name": "돈이 보이는 경제수업",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCfAQXV6xjUhynE3qY-IEAAA/videos"
+ },
+ {
+  "name": "콧수염 경제학",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCDMSW-sCNhLadzaGoRPjRRg/videos"
+ },
+ {
+  "name": "깊은 경제",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCu4AJeb4Uv9OkqiabTJ13DQ/videos"
+ },
+ {
+  "name": "충격경제학",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCskVUSpwzoNLjDQthwLye9g/videos"
+ },
+ {
+  "name": "안전경제학",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCG7uyFm6QOKV5yfsXVUX-TA/videos"
+ },
+ {
+  "name": "보통의 경제학 - 쉬운 경제 지식",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCXa2557vQIHgOSpuxuhfE4w/videos"
+ },
+ {
+  "name": "돈의시선",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCY1vwGjZMzmdduB6LS6cuYg/videos"
+ },
+ {
+  "name": "경제이야기",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCse2qRMJ1P4EeJ3boSCZR7g/videos"
+ },
+ {
+  "name": "미니소식단",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCz-m6nRrX7oUhg6e0_nwWtw/videos"
+ },
+ {
+  "name": "경제 속사정",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC4BrdNAkFZWv6um59O63I9Q/videos"
+ },
+ {
+  "name": "퇴근후 경제학",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCt5-zOmdbbPve-KEQS4r-hg/videos"
+ },
+ {
+  "name": "경제한눈에",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC9FOg9rx8QRoqE2Nrh-02vQ/videos"
+ },
+ {
+  "name": "경제명탐정",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCTFgiQHMEWyrbnWQcfEN1Xg/videos"
+ },
+ {
+  "name": "코믹스 경제",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCY4FGn0d7ltiW6GDypGnaMA/videos"
+ },
+ {
+  "name": "원가 공개 경제학",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC092e5GLtfXQMFRCoJYB0lw/videos"
+ },
+ {
+  "name": "까칠한 밍광의 경제학",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCQUYP4l2g49AZLqa-sIm-uw/videos"
+ },
+ {
+  "name": "퐁퐁퐁경제학",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCdskFv3XMO41NG-UMuAfMyg/videos"
+ },
+ {
+  "name": "머니인사이드",
+  "type": "대형",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCxfko2YOD6DODYRGzeOPhIQ/videos"
+ },
+ {
+  "name": "지식인사이드",
+  "type": "대형",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCA_hgsFzmynpv1zkvA5A7jA/videos"
+ },
+ {
+  "name": "신사임당",
+  "type": "대형",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCaJdckl6MBdDPDf75Ec_bJA/videos",
+  "force_tier": "S"
+ },
+ {
+  "name": "크랩 KLAB",
+  "type": "대형",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCoxT1kQSLq564FwpK473w-g/videos",
+  "force_tier": "S"
+ },
+ {
+  "name": "언더스탠딩 : 세상의 모든 지식",
+  "type": "대형",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCIUni4ScRp4mqPXsxy62L5w/videos",
+  "force_tier": "S"
+ },
+ {
+  "name": "EO Korea",
+  "type": "대형",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCQ2DWm5Md16Dc3xRwwhVE7Q/videos",
+  "force_tier": "S"
+ },
+ {
+  "name": "경제사냥꾼",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC7usMJDHmtbs_oegmzQKKMA/videos"
+ },
+ {
+  "name": "경제스나이퍼",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCKdh8NJ8f1_5Xc4ru8kGl5Q/videos"
+ },
+ {
+  "name": "경제의 흐름",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCdk-xhKGSTI7LZ0iYL81wkA/videos"
+ },
+ {
+  "name": "슈카월드",
+  "type": "대형",
+  "categories": [
+   "시사",
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg/videos"
+ },
+ {
+  "name": "경제의 신호",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCBd1M2_5voU-QGYa2MMvYOA/videos"
+ },
+ {
+  "name": "경제학 똑똑",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC2aLhOkPPZEfxTGV7OqffbQ/videos"
+ },
+ {
+  "name": "경제의 시작",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCzjmNt4AViR0rQpP6n99ZxA/videos"
+ },
+ {
+  "name": "단하나 경제학",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCAcX-VjmWB1dYPlAP7j_Htw/videos"
+ },
+ {
+  "name": "경제치트키",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCOqFcncIHYCt1Is7GzeT7oA/videos"
+ },
+ {
+  "name": "지식왕천재",
+  "type": "AI",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCn222kwFLDyPzh1ARzLe-tA/videos"
+ },
+ {
+  "name": "돈의열전",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC3OMoXs8Vaxdu3RTAGqwLfA/videos"
+ },
+ {
+  "name": "골드바 경제학",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC93h1a_Cs9Zncv2V3oHwCTw/videos"
+ },
+ {
+  "name": "스피드경제",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCxiM76orVSHlskkLeN_NxpQ/videos"
+ },
+ {
+  "name": "지금경제",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCMAtLzceOE4weyN-Lf4zXAw/videos"
+ },
+ {
+  "name": "경제중심지",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC2OKEf-u1WePToSaz9nLuOg/videos"
+ },
+ {
+  "name": "인생천재",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCxlUD-zzjz8vURg-olPl4MQ/videos"
+ },
+ {
+  "name": "오지랖경제",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC9FfMrpz8TJMTi84Dlc-ySg/videos"
+ },
+ {
+  "name": "바이스톰 코리아",
+  "type": "일반",
+  "categories": [
+   "시사",
+   "국뽕",
+   "해외반응"
+  ],
+  "url": "https://www.youtube.com/channel/UC_YMjWL8rj2TRkunDRrlUPA/videos"
+ },
+ {
+  "name": "쓸모왕",
+  "type": "일반",
+  "categories": [
+   "시사",
+   "국뽕",
+   "해외반응"
+  ],
+  "url": "https://www.youtube.com/channel/UCVObSp4MlJwCsh6vtKz4PHQ/videos"
+ },
+ {
+  "name": "홍시채널",
+  "type": "일반",
+  "categories": [
+   "시사",
+   "국뽕",
+   "해외반응"
+  ],
+  "url": "https://www.youtube.com/channel/UCGv2BVEQQwcezvFXbEX8xnQ/videos"
+ },
+ {
+  "name": "꿀튜브",
+  "type": "일반",
+  "categories": [
+   "시사",
+   "국뽕",
+   "해외반응"
+  ],
+  "url": "https://www.youtube.com/channel/UCWBhajLdX4Go7KHzDWyBHXw/videos"
+ },
+ {
+  "name": "이상하TV",
+  "type": "일반, 뉴스",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCsOFUBNmRjtvK2TQcITBVEA/videos"
+ },
+ {
+  "name": "영양만점경제",
+  "type": "일반, 뉴스",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCKZaPo7JnipwYuVgwpu07HA/videos"
+ },
+ {
+  "name": "경제담론",
+  "type": "일반, 뉴스",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCOiRCmnv_nX2ypat6DNRhmQ/videos"
+ },
+ {
+  "name": "세상해설소",
+  "type": "일반, 뉴스",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCskY2hb_QQrqLhCipN4MDVQ/videos"
+ },
+ {
+  "name": "역사여행",
+  "type": "일반, 뉴스",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCCEvBFx52AFs4iff-9FMBFQ/videos"
+ },
+ {
+  "name": "백만사전",
+  "type": "일반, 뉴스",
+  "categories": [
+   "경제",
+   "시사"
+  ],
+  "url": "https://www.youtube.com/channel/UCctpAWSAuzdHPi7HnUoDgFg/videos"
+ },
+ {
+  "name": "한반도 백과사전",
+  "type": "일반, 뉴스",
+  "categories": [
+   "시사",
+   "국뽕"
+  ],
+  "url": "https://www.youtube.com/channel/UCFZHPrufdDE7AKeF7wule9A/videos"
+ },
+ {
+  "name": "일등경제",
+  "type": "일반, 뉴스",
+  "categories": [
+   "시사",
+   "국뽕"
+  ],
+  "url": "https://www.youtube.com/channel/UCLjD99jX6LOYWeFZLQQNHTg/videos"
+ },
+ {
+  "name": "경제백서",
+  "type": "일반, 뉴스",
+  "categories": [
+   "경제",
+   "국뽕"
+  ],
+  "url": "https://www.youtube.com/channel/UC8CWQas_ZPTFFoCrV0ONj0g/videos"
+ },
+ {
+  "name": "찐경제",
+  "type": "일반, 뉴스",
+  "categories": [
+   "경제",
+   "국뽕"
+  ],
+  "url": "https://www.youtube.com/channel/UC-PQPucINFHZAla_ri355RA/videos"
+ },
+ {
+  "name": "멋진 경제학",
+  "type": "일반, 뉴스",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCpRe9cd_kjrbpaxWrZ1SX7g/videos"
+ },
+ {
+  "name": "안경 경제학",
+  "type": "일반, 뉴스",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCJG9mwOwrHpNZRalbZjkk_g/videos"
+ },
+ {
+  "name": "경제바른길",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCQ1-kJ6mE4kxxTpOq-vZlIg/videos"
+ },
+ {
+  "name": "지식코드",
+  "type": "일반",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCD-hui0lRQfBGOHGSkUsHsA/videos"
+ },
+ {
+  "name": "무궁화경제",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCvm6lnP_tukv6GiBBXk-uQQ/videos"
+ },
+ {
+  "name": "마농의 시선",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCtJB07V9jTQqej10XlL89Ww/videos"
+ },
+ {
+  "name": "인류의서재",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCH_meKfR5VBaLT4Dwo-cfIg/videos"
+ },
+ {
+  "name": "경제톡톡",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC1cGmVfo9Rr8g7JrXGUVQpg/videos"
+ },
+ {
+  "name": "5천만 경제",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCkmaGEzCpB4Po3Ptl1UQ5cg/videos"
+ },
+ {
+  "name": "경제야 고맙다",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCMUaLd3PpogS-v_NvroZV9A/videos"
+ },
+ {
+  "name": "탁경제",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCBy9BR_K3C6ER3EzmooK0Zg/videos"
+ },
+ {
+  "name": "몰랐던 경제",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UClrL_jEeAYjl4hTCvN_RhJg/videos"
+ },
+ {
+  "name": "경제석사",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC3N_Kz5AYR7dkrPZHz0q83w/videos"
+ },
+ {
+  "name": "이대표 경제학",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCGzCvCq2JuFlaC-OBMlZwug/videos"
+ },
+ {
+  "name": "경제스토커",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC3lwzeugGVonQmPTyZJBhqA/videos"
+ },
+ {
+  "name": "알쓸경제픽TV",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC1VcyAkdaqacTzWa4QPxSuw/videos"
+ },
+ {
+  "name": "경제의 진짜 이유",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCj8LrGNo1sUw-h_YqEpbs1g/videos"
+ },
+ {
+  "name": "왜 망했을까",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCrtCuryqJqhD8TU9VvKjCRA/videos"
+ },
+ {
+  "name": "신비한 건축사전",
+  "type": "참고, AI고퀄",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCeEM8XgdgUyaWE1Z6_5sHbQ/videos"
+ },
+ {
+  "name": "머니스웨거",
+  "type": "참고, AI고퀄",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCHHaqYhO5hbqx4x3f96xJaQ/videos"
+ },
+ {
+  "name": "오십의 경제지도",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCqcbPnnY1jxklrdTwLH0qqA/videos"
+ },
+ {
+  "name": "경제상담소",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCmTSPV37cO8PKo1Vg8KGIuw/videos"
+ },
+ {
+  "name": "국뽕치사량",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCSzKb6c5Hhf5Z2MYimNgqlw/videos"
+ },
+ {
+  "name": "아무튼",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC1qkrJesgkKD0zl659fsUqA/videos"
+ },
+ {
+  "name": "떠먹여주는교양",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCAq8mAAFLIKXEK3nZ4I7L4w/videos"
+ },
+ {
+  "name": "아니모 인생기록관",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCQi6ZveFxKftWxiADk_o0BQ/videos"
+ },
+ {
+  "name": "무릎탁경제학",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCv8c3kIoZ6Z8HN_GfopbeCQ/videos"
+ },
+ {
+  "name": "알기쉬운 경제스쿨",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCecKUJ_BDvc2iEtB-n3VZ8g/videos"
+ },
+ {
+  "name": "해외감동오픈",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCJymjv6IDHQGiOQB_wrHwjA/videos"
+ },
+ {
+  "name": "한국경제의저력",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC3ym_5MrKoH3WPJHmn7uhng/videos"
+ },
+ {
+  "name": "머니인더트랩",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCtjj8T7n2_jS92pfMeWdoWQ/videos"
+ },
+ {
+  "name": "경제꽈배기",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCfUf6Mf8mWh5CnyI1zkbEHg/videos"
+ },
+ {
+  "name": "누룽지 - 정보를 구수하고 빠삭하게 알려드림",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCAGsOPVivN4YgJRf6Y89eOA/videos"
+ },
+ {
+  "name": "연금 받는 형",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCT_-hLYlO4rlbvccX1eMD_w/videos"
+ },
+ {
+  "name": "경제한숟깔",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCRVgoiaJ8tCbSknBlyIr_SQ/videos"
+ },
+ {
+  "name": "감동대학",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC0dasNNpmkNDs6G3wkdqMAg/videos"
+ },
+ {
+  "name": "감동아파트",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCmVi-RrIbeMAut_Jji2W__Q/videos"
+ },
+ {
+  "name": "한국의 자존심",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCZG2xerRD8cMZC2UJGztM_A/videos"
+ },
+ {
+  "name": "새파란 경제",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCX_pKKqKCULJHf5mKA6rSmA/videos"
+ },
+ {
+  "name": "데일머니",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC0j8HqSkiTa9rdyWUConeGA/videos"
+ },
+ {
+  "name": "국뽕홀릭",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCvfUWE6bpqask2-nGSDXeNA/videos"
+ },
+ {
+  "name": "오픈랩TV",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC_rVWUcJGwLC41LH2cVN7FA/videos"
+ },
+ {
+  "name": "경제한눈",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC081-ID_nhLyzNFtpCAhnFA/videos"
+ },
+ {
+  "name": "찬란한 삶의 기록",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCEczDso_IPY2A_PztmMeCAw/videos"
+ },
+ {
+  "name": "대한 한수",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCoPiI9khOWau9j3GPZ56X5g/videos"
+ },
+ {
+  "name": "인생2막 경제노트",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCnyULqbW8dbIHO_jQTXXQmA/videos"
+ },
+ {
+  "name": "속삭이는경제학",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCBGWEvB7VjjA2JTvwV0JZYQ/videos"
+ },
+ {
+  "name": "카라쨩",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCAtJu9lyIMYzP3yvbpGj06Q/videos"
+ },
+ {
+  "name": "지구촌리포트",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCAlEkyAfK71hS1STAH6bFEg/videos"
+ },
+ {
+  "name": "mads winter",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCcU156xM3AzL3yRgspj9L7g/videos"
+ },
+ {
+  "name": "경제의 울타리",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCeWcwaB0LdQjW9YRR4oiM8Q/videos"
+ },
+ {
+  "name": "머니프렌즈",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC71EGNV2mkUavJYvu-uWH8g/videos"
+ },
+ {
+  "name": "모롱월드 - 세상이 돌아가는 이야기",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCk9KZlIqewsLGil9Ixl4bCg/videos"
+ },
+ {
+  "name": "경제포커스",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCM4pNcjNnWcMH0CQRhWurJg/videos"
+ },
+ {
+  "name": "새싹경제학",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCErWbbR5conEAOj_i2wUNWQ/videos"
+ },
+ {
+  "name": "마루의 경제학",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC1ExpDr5R7OxTD0MImEO18w/videos"
+ },
+ {
+  "name": "한국초격차경제",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCYKIBZnriMc1IohU8Le5rtg/videos"
+ },
+ {
+  "name": "돈의 흐름",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCGkPJ595UNfwiMpODMv8kiA/videos"
+ },
+ {
+  "name": "기업실록",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC-m8cqXAh4ah_jR6LrvIyLA/videos"
+ },
+ {
+  "name": "경제 참견소",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCK_U_kclhlfMDlrCPnZFIfA/videos"
+ },
+ {
+  "name": "경제K파워",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC9nsOW6kjX1sDG6MIt4eiJg/videos"
+ },
+ {
+  "name": "경제학일번지",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCi47LtMbpvf4y9tCT3WrbWQ/videos"
+ },
+ {
+  "name": "세상천지",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC0Vt_TfId217rJXeFZtindA/videos"
+ },
+ {
+  "name": "잡식왕",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCtCp1dJ0QSuFMc8Z4M7g5LQ/videos"
+ },
+ {
+  "name": "감동의방",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCBjEVVJTzDRZkfzTebzOXLg/videos"
+ },
+ {
+  "name": "하루빨리경제학",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCr5Kwk79-o57rSScqOKnCCQ/videos"
+ },
+ {
+  "name": "한국백서",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCYuFg7FV_D4n69Irg409jyg/videos"
+ },
+ {
+  "name": "투자한잔",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCH57TVMKyrp-gmEKQRr7d6Q/videos"
+ },
+ {
+  "name": "경제참견쟁이",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC0mAad1Kb_Rt7bqw_94rs1g/videos"
+ },
+ {
+  "name": "경제비타민",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCPwsULoI7GbJQpiBlnPn3Bw/videos"
+ },
+ {
+  "name": "실전경제",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCJGGijrbXvlTQ3hIAyK-pFg/videos"
+ },
+ {
+  "name": "경제콜렉터",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCA4rCVsO0EqZBVLU-ysSvBw/videos"
+ },
+ {
+  "name": "날씨환경청",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCYtssJbUBFho1AY9ixu6McA/videos"
+ },
+ {
+  "name": "스케치 경제학",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCDF8nSX72UYN-KL11EzSWPg/videos"
+ },
+ {
+  "name": "손바닥경제",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCju_tjw3QV15l6B6ZvCygBA/videos"
+ },
+ {
+  "name": "경제히어로",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC2WWPwVaPOfvnWHVmnjNvOA/videos"
+ },
+ {
+  "name": "꾸준한 경제",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCtAfLywLQHFG_83zCuhDYrA/videos"
+ },
+ {
+  "name": "경제수첩",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC8PEz1kF-8WLaTc8E7k8wpQ/videos"
+ },
+ {
+  "name": "쿨한 경제학",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCKcs2GxV73M_-L_F5138xPA/videos"
+ },
+ {
+  "name": "노바: 와일드",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC0c8BjZQ-0Gf1LA7JM-ul5Q/videos"
+ },
+ {
+  "name": "똑소리나는 경제",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCDyYa5W3irNM3dDpajC9EWw/videos"
+ },
+ {
+  "name": "오늘을 말하다",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCfPF5iRUPExSHkCO9zayEfA/videos"
+ },
+ {
+  "name": "초격차경제",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCi-LStu7-eNrQihqni9zGjA/videos"
+ },
+ {
+  "name": "돈의 이야기",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC7tjLJdvbBVz4Ac0SC2jqOA/videos"
+ },
+ {
+  "name": "짜릿한경제학",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCRzL-raJPjMSf2x20r5Q0yw/videos"
+ },
+ {
+  "name": "우리가 몰랐던 경제",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCisKM7ZTMt5N0nkKMPHtijg/videos"
+ },
+ {
+  "name": "경제학TV",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCihfvDL8-2_laUcpdOrVozA/videos"
+ },
+ {
+  "name": "성실경제학",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC2yALkOs2FomlJW3KY1tz5Q/videos"
+ },
+ {
+  "name": "대한민국경제의힘",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCEeZjBqwtLkmmV3xLCvVvkQ/videos"
+ },
+ {
+  "name": "경제를 알아야",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCmgSAH0b5tzh5KkJjZBUHBw/videos"
+ },
+ {
+  "name": "금융의 권력",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCsqc50L29B7B_jFdbiNu7BA/videos"
+ },
+ {
+  "name": "경제 이야기꾼",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCUFGxD1Pteh0ezZ9hrx-zXw/videos"
+ },
+ {
+  "name": "신용마스터",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC0xf4yd7svvN94NGM5BVQUg/videos"
+ },
+ {
+  "name": "경제실험실",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCtF0zCkZKQFZf12_dScOxgQ/videos"
+ },
+ {
+  "name": "한뼘경제",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCLcGV_blilJlK7dqcsSwz3g/videos"
+ },
+ {
+  "name": "더시프트",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC-1RcfOBILQRgMzazGICiTw/videos"
+ },
+ {
+  "name": "퇴근후 경제학",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCt5-zOmdbbPve-KEQS4r-hg/videos"
+ },
+ {
+  "name": "레몬경제학",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC9KwB5HFhQEAiTb3M3plb_A/videos"
+ },
+ {
+  "name": "생생반응",
+  "type": "해외반응, 시사·국뽕",
+  "categories": [
+   "시사",
+   "국뽕"
+  ],
+  "url": "https://www.youtube.com/channel/UCuXyU2sGtQLnCiQkYjTb_wg/videos"
+ },
+ {
+  "name": "글로벌한국",
+  "type": "해외반응, 시사·국뽕",
+  "categories": [
+   "시사",
+   "국뽕"
+  ],
+  "url": "https://www.youtube.com/channel/UCvZhBe0Of9gbevwYhqkfeKw/videos"
+ },
+ {
+  "name": "한국찐반응",
+  "type": "해외반응, 시사·국뽕",
+  "categories": [
+   "시사",
+   "국뽕"
+  ],
+  "url": "https://www.youtube.com/channel/UCsvPNw8nTRonXF1lj-crXeQ/videos"
+ },
+ {
+  "name": "한파주의보",
+  "type": "해외반응, 시사·국뽕",
+  "categories": [
+   "시사",
+   "국뽕"
+  ],
+  "url": "https://www.youtube.com/channel/UCeE39SZaTlXeMk7O97g7tBQ/videos"
+ },
+ {
+  "name": "한국은말한다",
+  "type": "해외반응, 시사·국뽕",
+  "categories": [
+   "시사",
+   "국뽕"
+  ],
+  "url": "https://www.youtube.com/channel/UC8sgbEA0dCnWEFSDWFB537g/videos"
+ },
+ {
+  "name": "프레임드",
+  "type": "해외반응, 시사·국뽕",
+  "categories": [
+   "시사",
+   "국뽕"
+  ],
+  "url": "https://www.youtube.com/channel/UCpVHSYZKJYSaMvn5kgmdteQ/videos"
+ },
+ {
+  "name": "감동노다지",
+  "type": "해외반응, 시사·국뽕",
+  "categories": [
+   "시사",
+   "국뽕"
+  ],
+  "url": "https://www.youtube.com/channel/UC_GXtoObGKHX0uy5OIMaXlQ/videos"
+ },
+ {
+  "name": "코리아와우",
+  "type": "해외반응, 시사·국뽕",
+  "categories": [
+   "시사",
+   "국뽕"
+  ],
+  "url": "https://www.youtube.com/channel/UCL4swr6pYfgyCUKrLF15kEg/videos"
+ },
+ {
+  "name": "우리동네경제",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC-VpZid7uwiWld95uUjaYxw/videos"
+ },
+ {
+  "name": "쩐의경제학",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCGaisflfF5K5swSt2LAqLeg/videos"
+ },
+ {
+  "name": "우리의경제학",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCGCrs-Z35veRmRpCdw2_n2A/videos"
+ },
+ {
+  "name": "역사본능",
+  "type": "양산형, 역사·경제",
+  "categories": [
+   "경제",
+   "역사"
+  ],
+  "url": "https://www.youtube.com/channel/UCrpXhvqu7QKFIEOPeaA0aqA/videos"
+ },
+ {
+  "name": "지구촌경제학",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCqpAn755pnOKDEm5WW9kACA/videos"
+ },
+ {
+  "name": "재미주의",
+  "type": "대형",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCjhd8t2btm4VP10Pn7Vvv7w/videos"
+ },
+ {
+  "name": "백수경제학",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCz7XGdI4lN-Oo3u0hP5g4Qg/videos"
+ },
+ {
+  "name": "경제박사",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC16afF19sIGTcCi9Nfuokgw/videos"
+ },
+ {
+  "name": "경제한겹",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCzMtuaVvgtLXYBP_U10J0GQ/videos"
+ },
+ {
+  "name": "경제팡팡tv",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCTy_Hqtk2kPGFUu7E0EE3gw/videos"
+ },
+ {
+  "name": "경제학 진두부",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCeufdrZKlJzS1wWqVnUNSyA/videos"
+ },
+ {
+  "name": "사는게 경제",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCMGMs2pw_uVMxA3AnbDG0qw/videos"
+ },
+ {
+  "name": "돈맥짚기",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCIzrWAE3U-aYl5cgh9qTydg/videos"
+ },
+ {
+  "name": "이창민TV",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCyifrBCORwFq1Zcm9qJBMDA/videos"
+ },
+ {
+  "name": "안성빈TV",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCi4P7edBnaFplv3Bv_au4Cw/videos"
+ },
+ {
+  "name": "네가사는세상",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCsEZej_nE7BuTQ95s5kRevg/videos"
+ },
+ {
+  "name": "내가 반한 한국",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCBUpw-qKaxJYN95i2Y7GgUg/videos"
+ },
+ {
+  "name": "경제야뭐하니",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCW_P6WdNKlb18hv57FdwEBg/videos"
+ },
+ {
+  "name": "까치가 물어온 경제",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCUi1ph0rJYKKgtyg3T4nY8g/videos"
+ },
+ {
+  "name": "K브리핑",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCAUTgBA8hKc1bPK59g1pS-g/videos"
+ },
+ {
+  "name": "단독튜브",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC0julKgIDzqKV0T6aabO5bA/videos"
+ },
+ {
+  "name": "경제센스",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCWVZnnyCyURnEZa5kwS3r4w/videos"
+ },
+ {
+  "name": "숨결기록",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCqPMEBS7fo9HEj8x-AJM0gQ/videos"
+ },
+ {
+  "name": "돈의 맥락",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCeFiKG5t8-yIRiXW4cMj6fA/videos"
+ },
+ {
+  "name": "퇴근길 부동산",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC1dBBhK-q8aOd4WNVHiAqGg/videos"
+ },
+ {
+  "name": "대륙의 속내",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCWXRf0523yYkUs-RA2w9uyg/videos"
+ },
+ {
+  "name": "중국의 민낯",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCLuqjGLVFSUOq9KVvDfWkvA/videos"
+ },
+ {
+  "name": "누군가의 인생",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCdAioKB2VIaD_Yzl7fJCE5Q/videos"
+ },
+ {
+  "name": "지정학연구소",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCwD_xccmY2wv4j8VNZ5sv3A/videos"
+ },
+ {
+  "name": "제국 그 후",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCq4kNlL-jDxq0EG6nILxcQw/videos"
+ },
+ {
+  "name": "잡학도깨비",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC7vBbUB_NAIZpkVeezzODaA/videos"
+ },
+ {
+  "name": "돈맥경제TV",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCP25nEyPIBxqCaorxTS54Cg/videos"
+ },
+ {
+  "name": "경제탐정호호씨",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCFRPrF4ruRAuA3fFem1PF5Q/videos"
+ },
+ {
+  "name": "숫자 뒤의 세상",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCoqNBF3EdDjL5cV0t6Ygl7A/videos"
+ },
+ {
+  "name": "돈흐르네",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC8I5cG7D0BbUPdwoCaG_-CA/videos"
+ },
+ {
+  "name": "지식오케이",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCw5Ngyag_BJNC9LMgN2vXiQ/videos"
+ },
+ {
+  "name": "하마트",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC2ZkSr3_UGYS3C9_U5a7mmQ/videos"
+ },
+ {
+  "name": "칩스앤뉴스",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCU9Zb3X-UOVEy1I_pgyeK5g/videos"
+ },
+ {
+  "name": "경제의 민낯",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCqZYLbUNZBKStZYZWkSTJoA/videos"
+ },
+ {
+  "name": "상상지식",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCHb643fmgqYjl0uKMMwJHVA/videos"
+ },
+ {
+  "name": "이 경제가 알고싶다",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCKnmRjtoj2QGxbwZO0XdloA/videos"
+ },
+ {
+  "name": "지식부엉이",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCzXV3Np_oXOFLcmeOg29BXQ/videos"
+ },
+ {
+  "name": "숨은장부",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCeYystGKhgTdKtDSMRO-bZQ/videos"
+ },
+ {
+  "name": "감탄경제",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC9xZPdzjrXwBWUi_ZAqr3Xg/videos"
+ },
+ {
+  "name": "경제분석가",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCbPL7eTVuEgiQoPFciF3thg/videos"
+ },
+ {
+  "name": "빛나는1분",
+  "type": "양산형, IT",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCfB_LxSkI9eCp4tCPuj4rJQ/videos"
+ },
+ {
+  "name": "이유채집",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCEZPFO6M5RlkoUMfXT2FEXA/videos"
+ },
+ {
+  "name": "일어나자 코리아",
+  "type": "양산형, 해외반응",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCWQK5G-9VKkPMaIgt1oaTiw/videos"
+ },
+ {
+  "name": "빠꼼경제",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCpFgkHCSjutpIijm5Py1ChQ/videos"
+ },
+ {
+  "name": "쉬운경제톡톡",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCeNNEJ2P1oWiTY9x4h3Dy-A/videos"
+ },
+ {
+  "name": "부자들의 경제학",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC9tFiiEcqR66b3WDMX9LzrQ/videos"
+ },
+ {
+  "name": "모둠경제",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCkH-bwQ51ZCyYDWQLKKdYmA/videos"
+ },
+ {
+  "name": "코리아단골",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCEhugCW9P1-Ax137y6-F3Qg/videos"
+ },
+ {
+  "name": "넥스트스코프",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCw7ksiY1HdMcUBH0N5Hrk4Q/videos"
+ },
+ {
+  "name": "한류특파원",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCn72zVvNFgTkib1UgL0XvKQ/videos"
+ },
+ {
+  "name": "압도적K",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC96qf-1Mr-n7IqUC3BeganA/videos"
+ },
+ {
+  "name": "경제두둥",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCW1p4PyO1k21EW6FMDq0nYg/videos"
+ },
+ {
+  "name": "K뷰티국대템",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCKwZZ2p7-O7w_fjkAYiWXXg/videos"
+ },
+ {
+  "name": "경제콜라주",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC9SWL9MQnkNbqJzalmOX_4Q/videos"
+ },
+ {
+  "name": "경제한바퀴",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC5tYcKHZ_63Ykr1o9CtGYYg/videos"
+ },
+ {
+  "name": "돈맥상통",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCwbeqqZEA2fWAgjFTKd1OtQ/videos"
+ },
+ {
+  "name": "이슈한바퀴",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCO56pNN228bw3xRCpqu5-cQ/videos"
+ },
+ {
+  "name": "어쩌다보니 이원장",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCjRXuMh8IIjhu8-fXRhaxQQ/videos"
+ },
+ {
+  "name": "역전경제학",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCxIznUM-09V33XXvzVEH4Pg/videos"
+ },
+ {
+  "name": "역사 속으로",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCvk7riWXYWxPYJ5DvYvcf4Q/videos"
+ },
+ {
+  "name": "경제감정소",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCmim0JbstPcKkJH5facm2bQ/videos"
+ },
+ {
+  "name": "경제부검실",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UC66aMQL9z_Se0zQqW3zUTdw/videos"
+ },
+ {
+  "name": "세계경제사",
+  "type": "양산형, 경제",
+  "categories": [
+   "경제"
+  ],
+  "url": "https://www.youtube.com/channel/UCQDUE7_SVpGgHMoIShtmGRg/videos"
+ },
+ {
+  "cid": "UCEBbdZMdMMTJ3J03506JCJQ",
+  "name": "이코로그",
+  "url": "https://www.youtube.com/channel/UCEBbdZMdMMTJ3J03506JCJQ",
+  "tier": "S-신생",
+  "subs": 2420,
+  "avg_views": 1981,
+  "top5_30d": 138000,
+  "explosion_threshold": 8000,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-11-22",
+  "added_note": "신비 몰락 결 · 꿀벌/양봉 56만(11/20) · 사용자 컨펌 11/22"
+ },
+ {
+  "cid": "UCniTYl98JlclnIx_Bpsn9qg",
+  "name": "일해볼까",
+  "url": "https://www.youtube.com/channel/UCniTYl98JlclnIx_Bpsn9qg",
+  "tier": "S-신생",
+  "subs": 2920,
+  "avg_views": 141000,
+  "top5_30d": 408800,
+  "explosion_threshold": 423000,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-11-24",
+  "added_note": "벤치 610196회 · \"월 700 번다더니\" 56세 퇴직자가 탑차 사서 택배 1년 해보니, 택 · 사용자 컨펌 11/24"
+ },
+ {
+  "cid": "UClQvtnp9WSaZZIQG09xYWaA",
+  "name": "한판뒤집기",
+  "url": "https://www.youtube.com/channel/UClQvtnp9WSaZZIQG09xYWaA",
+  "tier": "S-신생",
+  "subs": 1840,
+  "avg_views": 742,
+  "top5_30d": 271800,
+  "explosion_threshold": 8000,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-11-24",
+  "added_note": "벤치 1266174회 · 싸다고 BYD 산 한국 사람들, 1년 뒤 정비소에서 받아 든 견적과 내  · 사용자 컨펌 11/24"
+ },
+ {
+  "cid": "UCXKNmGWg8VKGXUFKh_rkxBw",
+  "name": "맵피셜 Mapficial",
+  "url": "https://www.youtube.com/channel/UCXKNmGWg8VKGXUFKh_rkxBw",
+  "tier": "S-신생",
+  "subs": 3750,
+  "avg_views": 854,
+  "top5_30d": 244160,
+  "explosion_threshold": 8000,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-11-24",
+  "added_note": "벤치 1201454회 · 왜 기술은 되는데 제주 해저터널은 19년째 안 뚫릴까요? · 사용자 컨펌 11/24"
+ },
+ {
+  "cid": "UCHT4nlvrOYNbM4yfmQVF2Bw",
+  "name": "경제파워",
+  "url": "https://www.youtube.com/channel/UCHT4nlvrOYNbM4yfmQVF2Bw",
+  "tier": "S-신생",
+  "subs": 1590,
+  "avg_views": 451,
+  "top5_30d": 221795,
+  "explosion_threshold": 8000,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-11-24",
+  "added_note": "벤치 403077회 · 연봉 4억 줘도 안 온다｜돈을 많이 줘도 안 가는 직업 TOP5 · 사용자 컨펌 11/24"
+ },
+ {
+  "cid": "UCokow6bkDDuWF3NXQDMXQ9g",
+  "name": "국뽕특파원",
+  "url": "https://www.youtube.com/channel/UCokow6bkDDuWF3NXQDMXQ9g",
+  "tier": "S-신생",
+  "subs": 2130,
+  "avg_views": 1950,
+  "top5_30d": 170340,
+  "explosion_threshold": 8000,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-11-24",
+  "added_note": "벤치 689101회 · 프랑스 1위 방송 TF1 한국 특집에 프랑스인들 \"이건 미래예요, 우리보 · 사용자 컨펌 11/24"
+ },
+ {
+  "cid": "UCXaHB274YQ_V3IHxpvR85iQ",
+  "name": "지식 드림",
+  "url": "https://www.youtube.com/channel/UCXaHB274YQ_V3IHxpvR85iQ",
+  "tier": "A-신생",
+  "subs": 734,
+  "avg_views": 2700,
+  "top5_30d": 143440,
+  "explosion_threshold": 8100,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-11-24",
+  "added_note": "벤치 509454회 · 북미와 남미 사이 100km에만, 100년째 길이 없는 이유 · 사용자 컨펌 11/24"
+ },
+ {
+  "cid": "UCrXsxGNxToYFOgmTeq6RfsQ",
+  "name": "돈의 거울",
+  "url": "https://www.youtube.com/channel/UCrXsxGNxToYFOgmTeq6RfsQ",
+  "tier": "A-신생",
+  "subs": 2470,
+  "avg_views": 1550,
+  "top5_30d": 94200,
+  "explosion_threshold": 8000,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-11-24",
+  "added_note": "벤치 172240회 · 중국이 한국만큼은 꼭 붙잡으려는 이유, 10년 막던 문을 먼저 열었다 · 사용자 컨펌 11/24"
+ },
+ {
+  "cid": "UCwkasJ7WR2dX1-P_QGPx9Kg",
+  "name": "세컨드커브",
+  "url": "https://www.youtube.com/channel/UCwkasJ7WR2dX1-P_QGPx9Kg",
+  "tier": "A-신생",
+  "subs": 1160,
+  "avg_views": 45450,
+  "top5_30d": 84580,
+  "explosion_threshold": 136350,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-11-24",
+  "added_note": "벤치 134912회 · 리트 만점도 세무사 수석도 AI였다… 머스크가 10년 전 아이들을 학교에 · 사용자 컨펌 11/24"
+ },
+ {
+  "cid": "UCWWkp7AM5J8UoE6u-WRr5Zg",
+  "name": "나",
+  "url": "https://www.youtube.com/channel/UCWWkp7AM5J8UoE6u-WRr5Zg",
+  "tier": "A-신생",
+  "subs": 1950,
+  "avg_views": 1600,
+  "top5_30d": 76800,
+  "explosion_threshold": 8000,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-11-24",
+  "added_note": "벤치 320723회 · 대한민국 고층 아파트 지금 다 감추고있어요 · 사용자 컨펌 11/24"
+ },
+ {
+  "cid": "UCREiB4XJN96Di8sX8jSWg7Q",
+  "name": "민트경제학",
+  "url": "https://www.youtube.com/channel/UCREiB4XJN96Di8sX8jSWg7Q",
+  "tier": "A-신생",
+  "subs": 5600,
+  "avg_views": 4150,
+  "top5_30d": 76000,
+  "explosion_threshold": 12450,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-11-24",
+  "added_note": "벤치 229622회 · \"이걸 한국이 먼저 했다고?\" 외국이 놀라서 따라 한 한국 발상 TOP7 · 사용자 컨펌 11/24"
+ },
+ {
+  "cid": "UCsWNxt4u1wLVh-qNup8UnxA",
+  "name": "첫번째경제학",
+  "url": "https://www.youtube.com/channel/UCsWNxt4u1wLVh-qNup8UnxA",
+  "tier": "B-신생",
+  "subs": 378,
+  "avg_views": 301,
+  "top5_30d": 57860,
+  "explosion_threshold": 8000,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-11-24",
+  "added_note": "벤치 145212회 · 일본은 경트럭, 미국은 픽업인데, 왜 한국만 온 나라가 1톤 포터를 탈까 · 사용자 컨펌 11/24"
+ },
+ {
+  "cid": "UC1svPlZhZkFROW5WseKgI7A",
+  "name": "김지호의 공간문해력",
+  "url": "https://www.youtube.com/channel/UC1svPlZhZkFROW5WseKgI7A",
+  "tier": "S",
+  "subs": 38900,
+  "avg_views": 135500,
+  "top5_30d": 717000,
+  "explosion_threshold": 406500,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-11-25",
+  "added_note": "벤치 2579630회 · “팔고 싶어도 안 팔립니다” 내 집이 노후를 망치는 소름 돋는 이유 · 사용자 컨펌 11/25"
+ },
+ {
+  "cid": "UCiYP2Q5nQApZKA5MyJ4wlZQ",
+  "name": "세계별별",
+  "url": "https://www.youtube.com/channel/UCiYP2Q5nQApZKA5MyJ4wlZQ",
+  "tier": "S-신생",
+  "subs": 11400,
+  "avg_views": 2150,
+  "top5_30d": 212280,
+  "explosion_threshold": 8000,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-11-25",
+  "added_note": "벤치 1005283회 · 항공모함보다 큰 488m 선체로 태풍 치는 바다 위에서 천연가스를 액화하 · 사용자 컨펌 11/25"
+ },
+ {
+  "cid": "UCjto4Ndad-CRo3KzNvo6q_w",
+  "name": "우아한 경제",
+  "url": "https://www.youtube.com/channel/UCjto4Ndad-CRo3KzNvo6q_w",
+  "tier": "S-신생",
+  "subs": 3340,
+  "avg_views": 33000,
+  "top5_30d": 180400,
+  "explosion_threshold": 99000,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-11-25",
+  "added_note": "벤치 387602회 · \"촌스럽다고 조롱하더니?\" 코트만 입던 유럽 사람들, 지금 한국 롱패딩  · 사용자 컨펌 11/25"
+ },
+ {
+  "cid": "UCtBDC3k1s5_azaIyETeyrYQ",
+  "name": "경제꾸욱",
+  "url": "https://www.youtube.com/channel/UCtBDC3k1s5_azaIyETeyrYQ",
+  "tier": "A-신생",
+  "subs": 640,
+  "avg_views": 1700,
+  "top5_30d": 95660,
+  "explosion_threshold": 8000,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-11-25",
+  "added_note": "벤치 381043회 · \"우린 다 빚쟁이 됐습니다\" 주말마다 횟집 줄 서던 바닷가 포구·어시장  · 사용자 컨펌 11/25"
+ },
+ {
+  "cid": "UCGYocB46gJC6Q4XvD4WfrfQ",
+  "name": "지식챔프",
+  "url": "https://www.youtube.com/channel/UCGYocB46gJC6Q4XvD4WfrfQ",
+  "tier": "A-신생",
+  "subs": 585,
+  "avg_views": 679,
+  "top5_30d": 69260,
+  "explosion_threshold": 8000,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-11-25",
+  "added_note": "벤치 284193회 · 중국의 최대 미스터리 한국을 끝내 정복하지 못했던 진짜 이유 · 사용자 컨펌 11/25"
+ },
+ {
+  "cid": "UCCskOmXHWJZSsGN1uz6eDfQ",
+  "name": "경제를 알리자",
+  "url": "https://www.youtube.com/channel/UCCskOmXHWJZSsGN1uz6eDfQ",
+  "tier": "A",
+  "subs": 15600,
+  "avg_views": 25500,
+  "top5_30d": 62200,
+  "explosion_threshold": 76500,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-11-25",
+  "added_note": "벤치 549540회 · 황금알 낳던 1등 렌터카에 백화점까지 싹 다 처분? 요즘 롯데에 벌어지고 · 사용자 컨펌 11/25"
+ },
+ {
+  "cid": "UCnOVqafCVN7EtDGaCDJrNvQ",
+  "name": "김태호의 집중분석",
+  "url": "https://www.youtube.com/channel/UCnOVqafCVN7EtDGaCDJrNvQ",
+  "tier": "B-신생",
+  "subs": 1390,
+  "avg_views": 453,
+  "top5_30d": 39140,
+  "explosion_threshold": 8000,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-11-25",
+  "added_note": "벤치 169992회 · 유럽 미국에서 중국산 대신 새로운 한국 TV에 열광하는 진짜 이유. · 사용자 컨펌 11/25"
+ },
+ {
+  "cid": "UCS2zlYjPWw1B3qb5Yz2KOsw",
+  "name": "알짜 생활경제",
+  "url": "https://www.youtube.com/channel/UCS2zlYjPWw1B3qb5Yz2KOsw",
+  "tier": "B-신생",
+  "subs": 760,
+  "avg_views": 1100,
+  "top5_30d": 49320,
+  "explosion_threshold": 8000,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-11-26",
+  "added_note": "벤치 91,045회 · 불황일수록 돈 버는 실속 업종 TOP 5 · 사용자 컨펌 11/26"
+ },
+ {
+  "cid": "UC0Yo6jzAv4ZSgzy2XE_OKQQ",
+  "name": "일파만파tv",
+  "url": "https://www.youtube.com/channel/UC0Yo6jzAv4ZSgzy2XE_OKQQ",
+  "tier": "A-신생",
+  "subs": 2910,
+  "avg_views": 2000,
+  "top5_30d": 64680,
+  "explosion_threshold": 8000,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-11-27",
+  "added_note": "벤치 207937회 · \"정미소에서 태워 버리던 왕겨가 반도체·배터리 핵심 소재였습니다\" 흔해  · 사용자 컨펌 11/27"
+ },
+ {
+  "cid": "UCu1LVsXvLCFnhmfUZemmOEA",
+  "name": "이유랩",
+  "url": "https://www.youtube.com/channel/UCu1LVsXvLCFnhmfUZemmOEA",
+  "tier": "B-신생",
+  "subs": 97,
+  "avg_views": 519,
+  "top5_30d": 30341,
+  "explosion_threshold": 8000,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-11-27",
+  "added_note": "벤치 137813회 · 2000억 넣고 석 달 반 만에 또 휴업… 홈플러스는 왜 물건 살 돈이  · 사용자 컨펌 11/27"
+ },
+ {
+  "cid": "UCa9IExUk6DpBlHfPbOgA4Lw",
+  "name": "경제사위",
+  "url": "https://www.youtube.com/channel/UCa9IExUk6DpBlHfPbOgA4Lw",
+  "tier": "S-신생",
+  "subs": 7300,
+  "avg_views": 7550,
+  "top5_30d": 140600,
+  "explosion_threshold": 22650,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-12-01",
+  "added_note": "벤치 253278회 · 바가지에 분노한 한국인들이 대방어 손절… 대방어의 몰락 · 사용자 컨펌 12/1"
+ },
+ {
+  "cid": "UC5OT1HZ3CnwiWpggSZ-k6wA",
+  "name": "경제귀재",
+  "url": "https://www.youtube.com/channel/UC5OT1HZ3CnwiWpggSZ-k6wA",
+  "tier": "A-신생",
+  "subs": 3070,
+  "avg_views": 869,
+  "top5_30d": 90140,
+  "explosion_threshold": 8000,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-12-01",
+  "added_note": "벤치 351335회 · HD현대·삼성·한화가 승부 건 차세대 선박 기술 · 사용자 컨펌 12/1"
+ },
+ {
+  "cid": "UC1B5Cr4pV49VBJTfsoBSeYg",
+  "name": "더더",
+  "url": "https://www.youtube.com/channel/UC1B5Cr4pV49VBJTfsoBSeYg",
+  "tier": "B-신생",
+  "subs": 855,
+  "avg_views": 1500,
+  "top5_30d": 35400,
+  "explosion_threshold": 8000,
+  "poll_interval_min": 15,
+  "poll_minutes": 60,
+  "related_channels": [],
+  "added_at": "2026-12-01",
+  "added_note": "벤치 104577회 · 새로운 한류에 일본 초비상 다카이치는 지금 미칠지경이다 · 사용자 컨펌 12/1"
+ }
 ]
