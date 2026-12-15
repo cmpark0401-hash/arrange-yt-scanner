@@ -1,9 +1,10 @@
 name: Weekly Digest (Monday)
 
 on:
-  schedule:
-    # 매주 월요일 00:30 UTC = 09:30 KST
-    - cron: '30 0 * * 1'
+  # 2026-12-15 사용자: 다이제스트 알림 끔 — 자동 실행 중지(수동 실행만 가능)
+  # schedule:
+  #  # 매주 월요일 00:30 UTC = 09:30 KST
+  #  - cron: '30 0 * * 1'
   workflow_dispatch:
 
 jobs:
