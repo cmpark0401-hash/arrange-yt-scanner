@@ -1,9 +1,10 @@
 name: My Videos Monitor (1h)
 
 on:
-  schedule:
-    # 매 1시간 (UTC)
-    - cron: '5 * * * *'
+  # 2026-12-16 사용자: 자동 실행 중지(수동 실행만 가능)
+  # schedule:
+  #  # 매 1시간 (UTC)
+  #  - cron: '5 * * * *'
   workflow_dispatch:
 
 jobs:
