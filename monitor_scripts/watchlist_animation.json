@@ -1,0 +1,40 @@
+{
+ "channels": [
+  {
+   "cid": "UCGl5CNKNvKAXOh3f38DL5Hw",
+   "name": "IF 시나리오",
+   "handle": "/@IF시나리오",
+   "lang": "ko",
+   "role": "주력",
+   "subs": 4400,
+   "med30": 13500,
+   "joined": "2026. 10. 23.",
+   "note": "만약 당신이 ~라면 2인칭 체험·단순 2D 코드 애니·10/27 시작·현실 역할(재벌·사채)·생존이 10만+, 과학 가정은 1만↓",
+   "added": "2026-12-16"
+  },
+  {
+   "cid": "UCjPvRxC7N58rW0ZXVt6QjpQ",
+   "name": "타임슬립호텔",
+   "handle": "/@timesleephotel",
+   "lang": "ko",
+   "role": "참고",
+   "subs": 104000,
+   "med30": 145000,
+   "joined": "2025. 9. 23.",
+   "note": "2인칭 역사 체험·실사 AI 이미지·27분·구독 10만",
+   "added": "2026-12-16"
+  },
+  {
+   "cid": "UCoC0RBY-2M74wBIxXQUcgJw",
+   "name": "심야수신",
+   "handle": "/@심야수신",
+   "lang": "ko",
+   "role": "참고",
+   "subs": 4620,
+   "med30": 18000,
+   "joined": "2026. 10. 6.",
+   "note": "규칙 괴담·만화 캐릭터+사진 배경·10월 시작",
+   "added": "2026-12-16"
+  }
+ ]
+}
